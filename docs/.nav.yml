@@ -1,0 +1,40 @@
+sort:
+  by: path
+nav:
+  - Home: index.md
+  - Robust Toolbox:
+    - "robust-toolbox/*.md"
+    - Netcode:
+      - "robust-toolbox/netcode/*.md"
+    - Rendering:
+      - "robust-toolbox/rendering/*.md"
+    - Toolshed:
+      - "robust-toolbox/toolshed/index.md"
+      - "robust-toolbox/toolshed/*.md"
+    - Transform:
+      - "robust-toolbox/transform/*.md"
+    - User Interface:
+      - "robust-toolbox/user-interface/index.md"
+      - "robust-toolbox/user-interface/*.md"
+  - Space Station 14:
+    - "space-station-14/*"
+  - Developer Tutorials:
+    - development/tutorial/how-to-code.md
+    - development/tutorial/setup-dev-env.md
+    - development/tutorial/git-for-ss14.md
+    - SS14 By Example:
+      - "development/ss14-by-example/index.md"
+      - Making A Sprite Dynamic:
+        - "development/ss14-by-example/making-a-sprite-dynamic/*.md"
+      - UI And You:
+        - "development/ss14-by-example/ui-and-you/*.md"
+      - "development/ss14-by-example/*.md"
+  - Server Hosting:
+    - "https://docs.spacestation14.com/en/general-development/setup/server-hosting-tutorial.html"
+  - Design Proposals:
+    - "proposals/*/"
+  - Meetings:
+    - Admin:
+      - "meetings/admin/*.md"
+    - Maintainer:
+      - "meetings/maintainer/*.md"
