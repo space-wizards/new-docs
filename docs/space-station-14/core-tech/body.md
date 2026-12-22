@@ -1,10 +1,9 @@
 # Body
 
-```admonish warning "Warning"
-- BodySystem is still in its infancy, there are many behaviors which still do not exist.
-- If you are a downstream that relies on surgery, many behaviors will break if you move to the new BodySystem without easy replacement as of current writing.
-- Organ and BodySystem behavior is subject to change as it develops. Check breaking changes when you can!
-```
+!!! warning "Warning"
+    BodySystem is still in its infancy, there are many behaviors which still do not exist.<br>
+    If you are a downstream that relies on surgery, many behaviors will break if you move to the new BodySystem without easy replacement as of current writing.<br>
+    Organ and BodySystem behavior is subject to change as it develops. Check breaking changes when you can!
 
 What is a spessman? A miserable little pile of Containers!
 
@@ -34,10 +33,10 @@ For example, the way a body is visualized is almost enitrely done through organs
 
 ### Body Visuals: VisualBodyComponent
 
-```admonish note "Example"
-- Below we can see a body constructed of multiple organs with multiple markings
-- Each marking is attached to an organ rather than being attached to the body itself.
-```
+!!! example
+    Below we can see a body constructed of multiple organs with multiple markings<br>
+    Each marking is attached to an organ rather than being attached to the body itself.
+
 ![visualized body](../../assets/images/medical/peak-performance.png)
 
 Any organ which contributes to the body's sprite will have a VisualOrganComponent which provides data for that organ's sprite and visuals. Organs can also store markings which are handled by the VisualOrganMarkingsComponent which are self contained as well, handling sprites, layers and when to hide the markings in response to inventory items being equipped. 

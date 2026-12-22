@@ -2,15 +2,14 @@
 
 **Time:** 4 January 2024
 
-```admonish info
-**Attendees:**
-- PJB
-- Errant
-- Julian
-- Slam
-- ElectroSR
-- ShadowCommander
-```
+!!! info
+    **Attendees:**
+    - PJB
+    - Errant
+    - Julian
+    - Slam
+    - ElectroSR
+    - ShadowCommander
 
 Notice: This meeting was recorded:
 

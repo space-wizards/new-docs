@@ -1,8 +1,8 @@
 ﻿# Maintainer Meeting Notes - Date: 11 Dec 2021
 =
-```admonish info
-Any decisions taken in these notes may no longer be applicable.
-```
+!!! info
+    Any decisions taken in these notes may no longer be applicable.
+
 
 DrSmugleaf  
 Vera  

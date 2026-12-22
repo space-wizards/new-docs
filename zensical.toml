@@ -10,14 +10,16 @@ repo_url = "https://github.com/space-wizards/space-station-14"
 repo_name = "space-wizards/space-station-14"
 edit_uri = "https://github.com/space-wizards/docs/edit/main/docs/"
 
-# extra_css = ["stylesheets/extra.css"]
+extra_css = ["stylesheets/extra.css"]
 # extra_javascript = ["javascripts/extra.js"]
 
 [project.theme]
 # variant = "classic"
 # custom_dir = "overrides"
-# favicon = "images/favicon.png"
+favicon = "assets/misc/logo.png"
+logo = "assets/misc/logo.png"
 language = "en"
+
 features = [
   "announce.dismiss",
   "content.action.edit",
@@ -47,7 +49,6 @@ features = [
   # "toc.integrate",
 ]
 
-# logo = "assets/logo.png"
 
 # [project.theme.icon]
 # logo = "lucide/smile"

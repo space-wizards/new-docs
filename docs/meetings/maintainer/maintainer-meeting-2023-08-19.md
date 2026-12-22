@@ -1,7 +1,7 @@
 ﻿# Maintainer Meeting (19 Aug 2023)
-```admonish info
-Any decisions taken in these notes may no longer be applicable.
-```
+!!! info
+    Any decisions taken in these notes may no longer be applicable.
+
 
 **Time:** 19 Aug 2023 18:00 UTC
 

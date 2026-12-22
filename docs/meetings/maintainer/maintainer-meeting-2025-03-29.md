@@ -1,18 +1,17 @@
 # Maintainer Meeting (29 March 2025)
 
-```admonish info
-- Myra
-- Errant
-- Simyon
-- ScarKy0
-- Julian
-- PJB
-- Milon
-- Slam
-- Chromium
-- Orks
-- Slart
-```
+!!! info
+    - Myra
+    - Errant
+    - Simyon
+    - ScarKy0
+    - Julian
+    - PJB
+    - Milon
+    - Slam
+    - Chromium
+    - Orks
+    - Slart
 
 This meeting was recorded:
 

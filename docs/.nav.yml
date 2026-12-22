@@ -30,7 +30,7 @@ nav:
         - "development/ss14-by-example/ui-and-you/*.md"
       - "development/ss14-by-example/*.md"
   - Server Hosting:
-    - "https://docs.spacestation14.com/en/general-development/setup/server-hosting-tutorial.html"
+    - "server-hosting/*"
   - Design Proposals:
     - "proposals/*/"
   - Meetings:

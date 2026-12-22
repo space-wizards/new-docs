@@ -2,18 +2,17 @@
 
 **Time:** 18 January 2025
 
-```admonish info
-**Attendees:**
-- Myra (Vasilis)
-- Simyon
-- ScugKy0
-- Errent
-- Aeshus
-- Orks
-- chromiumboy
-- Julian
-- PJB
-```
+!!! info
+    **Attendees:**
+    - Myra (Vasilis)
+    - Simyon
+    - ScugKy0
+    - Errent
+    - Aeshus
+    - Orks
+    - chromiumboy
+    - Julian
+    - PJB
 
 This meeting was recorded:
 

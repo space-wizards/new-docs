@@ -3,7 +3,7 @@
 - Data-Oriented
 - Event-Driven
 - Turing-Complete
-- Approved by PJB[^1]
+- Approved by PJB
 - Powered by Graph Theory and AI Pathfinding
 - Coded by the same nerd who brought you atmos and botany :^)
 
@@ -46,9 +46,9 @@ An entity that has a construction graph will always be at one of the nodes, and 
 #### Nodes and entity prototypes
 Nodes can specify an entity prototype ID. An entity that arrives at a node that specifies a prototype different than the one it has will be deleted, and the specified entity prototype will be spawned at its place instead. When this happens, every container owned by the entity's `ConstructionComponent` will be transferred to the new entity. 
 
-```admonish info
-The specified entity prototype MUST have a `ConstructionComponent` with the correct graph and node.
-```
+!!! info
+    The specified entity prototype MUST have a `ConstructionComponent` with the correct graph and node.
+
 
 #### Actions
 You can specify actions that will be executed when an entity arrives at a node (whether it arrives by an edge, or is spawned while already at the node).
@@ -56,31 +56,40 @@ To create a new one, you must simply create a C# class that implements `IGraphAc
 Actions can do anything, from spawning a different prototype to deleting the entity itself.
 
 ---
+
 ### Edges
-Edges are the links or transitions between nodes. They specify the interactions required for an entity to change from a specific node to another one. 
+Edges are the links or transitions between nodes. They specify the interactions required for an entity to change from a specific node to another one.
+
 #### Completed actions
 You can specify actions that will be executed when an edge is completed, right before the entity reaches the new node. This uses the same classes as node actions, using `IGraphAction`. You can create new ones by implementing this interface in a new C# class.
+
 #### Conditions
 You can also specify conditions that must be satisfied for the edge to be available. These will all be checked before starting and during an edge. You can create custom actions by creating a new C# class that implements `IEdgeCondition`.
+
 #### Steps
 Steps are the interactions required for an entity to go from one node to another in an edge.
 An edge can specify as many steps needed as required.
+
 ##### Tool step
 This step requires you to use a tool with the right quality on the entity.
+
 ##### Material step
-This step requires you to insert an arbitrary amount of a material to an entity.
-    It works by *splitting* material stacks.
+This step requires you to insert an arbitrary amount of a material to an entity. It works by *splitting* material stacks.
+
 ##### Component step
-This step requires you to insert an entity with a specific component.
-    Using this step isn't discouraged, but using tags instead is recommended in most cases.
+This step requires you to insert an entity with a specific component. Using this step isn't discouraged, but using tags instead is recommended in most cases.
+
 ##### Tag step
 This step requires you to insert an entity with a specific tag.
+
 ##### Multiple Tags step
 This step requires you to insert an entity with a number of tags as specified by `allTags` and `anyTags`. `allTags` acts as an `AND` gate, while `anyTags` acts as an `OR` gate. You will only be able to insert entities that fulfills both requirements. You can specify only one of the two, or specify both at once.
+
 #### Containers
 Any step that needs the user to introduce an item to the construction (material, prototype and component steps) can store the introduced item in a named container on the entity. When the entity changes due to reaching a node with a different entity prototype, all those containers *will be transferred to the new entity*. The construction system allows you to use this stored item for any purpose, such as retrieving data in a component of the stored item for different effects (See the computer construction graph) or simply to "keep" and later return the same exact item an user introduced. 
 
 ---
+
 ### The construction graph Prototype
 
 Below you'll find an example construction graph, documented to teach how to write graphs.
@@ -411,5 +420,3 @@ They implement `IConstructionCondition`.
 ### Crafting
 
 **TODO**: Explain how item crafting graphs work.
-
-[^1]: PJB is really stinky.

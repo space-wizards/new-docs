@@ -3,20 +3,19 @@
 
 **Time:** 9 November 2024
 
-```admonish info
+!!! info
+    **Attendees:**
+    - Vasilis (Myra)
+    - Jezithyr
+    - notafet
+    - Lank
+    - Errant
+    - Ret
+    - Chromiumboy
+    - Slartibartfast
+    - PJB
+    - Shadowcommander
 
-**Attendees:**
-- Vasilis (Myra)
-- Jezithyr
-- notafet
-- Lank
-- Errant
-- Ret
-- Chromiumboy
-- Slartibartfast
-- PJB
-- Shadowcommander
-```
 
 Notice: This meeting was recorded: 
 

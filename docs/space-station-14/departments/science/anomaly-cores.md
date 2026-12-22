@@ -26,9 +26,8 @@ Decaying anomaly cores being time-limited is very important. This introduces mor
 
 ## The G.O.R.I.L.L.A Gauntlets
 
-```admonish info
-or, Gauntlets Orchestrating Relocation of Interloping and Ludicrously Livid Anomalies
-```
+!!! info
+    or, Gauntlets Orchestrating Relocation of Interloping and Ludicrously Livid Anomalies
 
 <img src="https://tgstation13.org/wiki/images/a/a3/Powerfist.png" width=64 height=64 style="image-rendering: pixelated"/>
 

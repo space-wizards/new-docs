@@ -176,9 +176,9 @@ So what does it do exactly? I'll use `BoxContainer` as an example. Suppose I edi
 <details>
   <summary>XAML Code (click to expand)</summary>
   
-  ```admonish info
-  Oh look, the escape menu has grown since the last time I edited this guide!
-  ```
+  !!! info
+    Oh look, the escape menu has grown since the last time I edited this guide!
+
   
   ```xml
     <BoxContainer Orientation="Vertical" SeparationOverride="4" MinWidth="150">

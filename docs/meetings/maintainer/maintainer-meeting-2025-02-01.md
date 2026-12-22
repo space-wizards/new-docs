@@ -2,20 +2,19 @@
 
 **Time:** 1 February 2025
 
-```admonish info
-**Attendees:**
-- Myra (Vasilis)
-- Errant
-- Scugky0
-- Slam
-- Orks
-- Slartibartfast
-- Aeshus
-- KaronSHB
-- Shadowcommander
-- Chromiumboy
-- Simyon
-```
+!!! info
+    **Attendees:**
+    - Myra (Vasilis)
+    - Errant
+    - Scugky0
+    - Slam
+    - Orks
+    - Slartibartfast
+    - Aeshus
+    - KaronSHB
+    - Shadowcommander
+    - Chromiumboy
+    - Simyon
 
 This meeting was recorded:
 

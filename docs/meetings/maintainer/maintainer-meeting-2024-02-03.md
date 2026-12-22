@@ -1,7 +1,7 @@
 ﻿# Maintainer Meeting (03 Feb 2024)
-```admonish info
-Any decisions taken in these notes may no longer be applicable.
-```
+!!! info
+    Any decisions taken in these notes may no longer be applicable.
+
 
 **Time:** 03 Feb 2024 18:00 UTC
 

@@ -1,8 +1,8 @@
 ﻿# Maintainer Meeting (5 Feb 2022)
 ===
-```admonish info
-Any decisions taken in these notes may no longer be applicable.
-```
+!!! info
+    Any decisions taken in these notes may no longer be applicable.
+
 
 **Time:** 5 Feb 2022 16:00 UTC
 

@@ -1,17 +1,16 @@
 # Maintainer Meeting (12 April 2025)
 
-```admonish info
-- Simyon
-- Errant
-- Slart
-- Scar
-- Orks
-- Notafet
-- Emo (Guest)
-- Chromiumboy
-- Myra (As audience)
-- PJB
-```
+!!! info
+    - Simyon
+    - Errant
+    - Slart
+    - Scar
+    - Orks
+    - Notafet
+    - Emo (Guest)
+    - Chromiumboy
+    - Myra (As audience)
+    - PJB
 
 This meeting was recorded:
 

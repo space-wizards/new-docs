@@ -1,8 +1,8 @@
 ﻿# Maintainer Meeting Notes - Date: 13 Nov 2021
 =
-```admonish info
-Any decisions taken in these notes may no longer be applicable.
-```
+!!! info
+    Any decisions taken in these notes may no longer be applicable.
+
 
 <!-- Attendees: -->
 DrSmugleaf  

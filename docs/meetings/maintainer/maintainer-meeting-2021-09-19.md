@@ -1,7 +1,6 @@
 ﻿# 2021-09-19 - Maintainer Meeting Notes
-```admonish info
-Any decisions taken in these notes may no longer be applicable.
-```
+!!! info
+    Any decisions taken in these notes may no longer be applicable.
 
 Attendees:  
 Paul  

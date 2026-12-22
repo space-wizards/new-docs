@@ -1,6 +1,5 @@
-```admonish warning "Attention: WIP!"
-This doc is actively under development and is not fully complete. Things may change!
-```
+!!! warning "Attention: WIP!"
+    This doc is actively under development and is not fully complete. Things may change!
 
 # Antagonist Design
 Antagonists are one of the fundamental pillars of Spacestation 14, serving as a way to inject chaos into a round. Historically the implementation of different antags has been very hit or miss, ranging from wildly successful (space wizard) to contentious and disliked (Revolutionaries).

@@ -90,10 +90,9 @@ To unlock a node, you must provide the stimulus for that node as well as the the
 Once the first stimulus is provided, an activation period (roughly 10 seconds) begins wherein all the stimuli activations will be recorded. 
 At the end of that period, if the stimuli recorded _exactly match_ a node's required stimuli, it will be unlocked.
 
-```admonish info
-Note that if you need stimuli A, B, and C but you instead provide A, B, C, and X, the node will not be unlocked.
-It must be an exact match and not simply a superset.
-```
+!!! info
+    Note that if you need stimuli A, B, and C but you instead provide A, B, C, and X, the node will not be unlocked.<br>
+    It must be an exact match and not simply a superset.
 
 Once unlocked, the node's effect will occur while a small animation and sound effect playing, giving feedback to the players that something has occured.
 

@@ -1,7 +1,7 @@
 ﻿# Maintainer Meeting (21 January 2023)
-```admonish info
-Any decisions taken in these notes may no longer be applicable.
-```
+!!! info
+    Any decisions taken in these notes may no longer be applicable.
+
 
 **Time:** 21 January 2023 19:00 UTC
 

@@ -164,9 +164,8 @@ In our prototype above, you might recall that we added `Sprite`, not `SpriteComp
 
 Now, let's go ahead and add PlaySoundOnUse to our prototype.
 
-```admonish info
-You must remove the `Component` part of the class suffix when using them in the prototype yaml. So `PlaySoundOnUseComponent` would be resolved as `PlaySoundOnUse` in the `components:` list in the yaml definition.
-```
+!!! info
+    You must remove the `Component` part of the class suffix when using them in the prototype yaml. So `PlaySoundOnUseComponent` would be resolved as `PlaySoundOnUse` in the `components:` list in the yaml definition.
 
 ```yaml
 - type: entity

@@ -32,9 +32,8 @@ Summarize any information that is needed to contextualize the proposed changes, 
 
 Also link any relevant discussions on Discord, GitHub, or HackMD that are relevant to the proposal.
 -->
-```admonish info
-As of the writing of this document, the Wizard has already been in the game for several months, during which it was moved from being a roundstart antagonist and sub-gamerule into being a purely mid-round antagonist due to some design issues that this document intends to address. Even with this, it should feature as a comprehensive guide to the whole of the Wizard's design and its philosophy, for contributors to reference in future developments of the role.
-```
+!!! info
+    As of the writing of this document, the Wizard has already been in the game for several months, during which it was moved from being a roundstart antagonist and sub-gamerule into being a purely mid-round antagonist due to some design issues that this document intends to address. Even with this, it should feature as a comprehensive guide to the whole of the Wizard's design and its philosophy, for contributors to reference in future developments of the role.
 
 The Wizard's existence is a culmination of the chaotic and goofy nature of the game, and has existed as an implementation in SS13 for over a decade. It's an extremely rare, high-chaos, high-impact, and highly disruptive solo antagonist. 
 

@@ -1,8 +1,8 @@
 ﻿# Maintainer Meeting (22 Jan 2022)
 =
-```admonish info
-Any decisions taken in these notes may no longer be applicable.
-```
+!!! info
+    Any decisions taken in these notes may no longer be applicable.
+
 
 DrSmugleaf  
 Vera  

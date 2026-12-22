@@ -32,9 +32,8 @@ Information helps mitigate these losses; knowing who to search, what materials t
 
 ## The Implant Problem
 
-```admonish quote
-Implant checking someone "just in case" after being arrested for some unrelated crime.
-```
+!!! quote
+    Implant checking someone "just in case" after being arrested for some unrelated crime.
 
 Implants are very useful to Syndicates since they allow direct access to certain functionality and are hidden by default. Security is unable to detect an implant unless it has been used, though it may be suspected through circumstantial evidence. The DNA Scrambler is a great example of this; if it's not witnessed being used, Security will first have to a) find the user, b) detect they are not on the manifest, c) make a determination whether a DNA implanter was used and/or find the used implanter. 
 
@@ -58,9 +57,8 @@ Note: The particulars of this suggestion may change as Newmed/Surgery gets imple
 
 ## The PDA / Uplink Problem
 
-```admonish quote
-Confiscating PDAs of anyone you suspect of being a traitor without proof.
-```
+!!! quote
+    Confiscating PDAs of anyone you suspect of being a traitor without proof.
 
 Uplinks are in a kind of weird situation where it's one of the most powerful tools for a Traitor and in-universe a very well-hidden feature, but at the same time it's also one of the easiest metaknowledge items in the game. As soon as a player has been found using a traitor-exclusive item Security players have to pretend that the PDA isn't a high target to confiscate. The reason for this is because you generally want antags to be able to use all their TC during a round to make it interesting. As such, the PDA may only be confiscated for two reasons:
 - Security finds an open uplink in the PDA.
@@ -83,12 +81,8 @@ The Uplink Patch would turn any object into a possible Uplink, making the permut
 
 ## The Thief Gloves Problem
 
-```admonish quote
-Checking black gloves without proper evidence leading to them
-```
-```admonish quote
-Checking for Chameleon gear when there is no reason to suspect it feels kinda metagaming, yeah? Especially since you now have to put the items on to even check.
-```
+!!! quote
+    Checking for Chameleon gear when there is no reason to suspect it feels kinda metagaming, yeah? Especially since you now have to put the items on to even check.
 
 Thief gloves come in two varieties, each with their own problem. 
 
@@ -110,15 +104,10 @@ This means that a thief is safe from having their gloves lost before committing 
 
 ## The Thief Kit Problem
 
-```admonish quote
-Seeing someone having an omega soap and assuming they therefore have a storage and DNA scramble implant
-```
-```admonish quote
-Seeing someone with a briefcase and concluding they are a thief
-```
-```admonish quote
-Knowing what thieves have in each kit
-```
+!!! quote
+    Seeing someone having an omega soap and assuming they therefore have a storage and DNA scramble implant<br>
+    Seeing someone with a briefcase and concluding they are a thief<br>
+    Knowing what thieves have in each kit
 
 This issue is quite apparent and probably one of the easier ones to catch, but that doesn't mean it's any less annoying for Security who have to pretend that the Thief they caught don't have certain items. This is mostly only relevant to some sets; finding out someone has a Chameleon jumpsuit makes it only natural to further investigate and find the other Chameleon clothing.
 
@@ -226,35 +215,25 @@ Not only does this solution tie in to the existing Mindshield system, but also m
 ## Other Problems that have PRs in the works
 
 ###  Roundtype problem
-```admonish quote
-Preparing for Nukies just because no antag activity has happened a while into the round.
-```
-```admonish quote
-"Quiet shift today"
-```
-```admonish quote
-"I found a cobra or some other syndicate tech on station/a syndicate has done something noticable. Main round antag is traitors."
-```
-```admonish quote
-"It's been strangely quiet and nothing has really happened in the first 30 minutes. Probably nukies"
-```
+!!! quote
+    Preparing for Nukies just because no antag activity has happened a while into the round.<br>
+    "Quiet shift today"<br>
+    "I found a cobra or some other syndicate tech on station/a syndicate has done something noticable. Main round antag is traitors."<br>
+    "It's been strangely quiet and nothing has really happened in the first 30 minutes. Probably nukies"
+
 Can be solved by adding single Traitors to non-Traitor gamemodes: https://github.com/space-wizards/space-station-14/pull/27501
 
 ### Map loot problem
-```admonish quote
-Every instance of Gamer Loot in the walls
-```
-```admonish quote
-Powergaming for maints loot
-```
+!!! quote
+    Every instance of Gamer Loot in the walls<br>
+    Powergaming for maints loot
+
 Can be solved by making map loot spawn randomly: https://github.com/space-wizards/space-station-14/pull/27082
 
 ### Overly suspicious players
-```admonish quote
-"I heard a flash somehwe near security, it must be revs! Cargo buy mindshields immediately"
-```
-```admonish quote
-YOOOOOOO YA WANT A STAMP FOR SOMETING NOT THAT IMPORTANT?, YA GONNA USE CYBERSUN PEN FOR EDITING THE PAPER!!, KOS
-```
+!!! quote
+    "I heard a flash somehwe near security, it must be revs! Cargo buy mindshields immediately"<br>
+    "YOOOOOOO YA WANT A STAMP FOR SOMETING NOT THAT IMPORTANT?, YA GONNA USE CYBERSUN PEN FOR EDITING THE PAPER!!, KOS"
+
 Can be solved by having a non-antag role mimicing antag behavior: https://github.com/space-wizards/docs/pull/129
 

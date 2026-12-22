@@ -1,8 +1,7 @@
 # Minor Antagonist: Thief
-```admonish warning "Attention: Legacy Documentation!"
-This document is ported from before the game-area reorganization and has not been reviewed or updated.
-It may not fit with the new design requirements.
-```
+!!! warning "Attention: Legacy Documentation!"
+    This document is ported from before the game-area reorganization and has not been reviewed or updated.<br>
+    It may not fit with the new design requirements.
 
 the purpose of this proposal is to add a new minor antagonist to the game, the Thief.
 This antagonist's specialty is stealing various items, structures and animals from the station, without resorting to violence or killing. 

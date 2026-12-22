@@ -2,22 +2,21 @@
 
 **Time:** 12 October 2024
 
-```admonish info
+!!! info
+    **Attendees:**
+    - Vasilis (Myra)
+    - PJB
+    - Errant
+    - ShadowCommander
+    - Jezithyr
+    - Slartibartfast
+    - Lank
+    - notafet
+    - keronsSHB
+    - ElectroSR
+    - Julian
+    - slambamactionman
 
-**Attendees:**
-- Vasilis (Myra)
-- PJB
-- Errant
-- ShadowCommander
-- Jezithyr
-- Slartibartfast
-- Lank
-- notafet
-- keronsSHB
-- ElectroSR
-- Julian
-- slambamactionman
-```
 Notice: This meeting was recorded:
 
 {% embed youtube id="4B80_pRZ_Mc" loading="lazy" %}

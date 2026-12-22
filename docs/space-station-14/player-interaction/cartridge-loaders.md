@@ -40,13 +40,14 @@ Example:
     ui: !type:NotekeeperUi
 ```
 ### Homescreen Items
-```admonish danger
-Homescreen items are not yet implemented
-```
+
+!!! danger
+    Homescreen items are not yet implemented
 
 Cartridges can add something to homescreen of a CartridgeLoader. The specific variant of cartridge loader isn't required to show these. (PDAs will but PCs might not)
 
 Homescreen Items are just text that will be displayed on the homescreen like:
+
 ```
 - Alerts: 0
 - New Messages: 14
@@ -54,5 +55,6 @@ Homescreen Items are just text that will be displayed on the homescreen like:
     John Genero caused an uproar when he slipped the clown that
     was leaving banana peels everywhere
 ```
+
 The items are sorted by a priorty property and there are a limited number of items that can be displayed.
 If an Item is added when the items are already full the lowest priority one gets removed.

@@ -2,16 +2,15 @@
 
 **Time:** 7 December 2024
 
-```admonish info
-**Attendees:**
-- Vasilis (Myra)
-- Chroimboy
-- Slartibartfast
-- Julian
-- Errant
-- PJB
-- Slam
-```
+!!! info
+    **Attendees:**
+    - Vasilis (Myra)
+    - Chroimboy
+    - Slartibartfast
+    - Julian
+    - Errant
+    - PJB
+    - Slam
 
 Notice: This meeting was recorded:
 

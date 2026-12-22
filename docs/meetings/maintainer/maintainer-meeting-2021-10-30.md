@@ -1,8 +1,7 @@
 ﻿2021-10-30 - Maintainer Meeting Notes
 ===
-```admonish info
-Any decisions taken in these notes may no longer be applicable.
-```
+!!! info
+  Any decisions taken in these notes may no longer be applicable.
 
 **Time:** 30.10.2021 16:00 UTC
 

@@ -1,6 +1,5 @@
-```admonish warning "Attention: Placeholder!"
-This section is a placeholder, pending a design-doc being created by the related work-group
-```
+!!! warning "Attention: Placeholder!"
+    This section is a placeholder, pending a design-doc being created by the related work-group
 # Player Interactions
 
 ## Systems/Mechanics related to common player interactions that are not department specific, if it's not specific to players then it belongs in Core Tech

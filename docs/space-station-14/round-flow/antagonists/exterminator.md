@@ -1,12 +1,11 @@
 # Exterminator
 
-```admonish warning "Removed"
-This content was removed in [#26978](https://github.com/space-wizards/space-station-14/pull/26978) due to the following:
-- At the time, the YAML was hostile to the ongoing medical refactor work.
-- The actual implementation encourages taking on the entire station/murderboning which is antithetical to the proposed design of minimal crossfire.
-- The antagonist was heavily metagamed.
-- There were calls for a complete redesign.
-```
+!!! warning "Removed"
+    This content was removed in [#26978](https://github.com/space-wizards/space-station-14/pull/26978) due to the following:<br>
+    - At the time, the YAML was hostile to the ongoing medical refactor work.<br>
+    - The actual implementation encourages taking on the entire station/murderboning which is antithetical to the proposed design of minimal crossfire.<br>
+    - The antagonist was heavily metagamed.<br>
+    - There were calls for a complete redesign.
 
 | Designers  | Implemented            | GitHub Links                                                 |
 |------------|------------------------|--------------------------------------------------------------|

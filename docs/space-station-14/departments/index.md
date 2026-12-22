@@ -1,12 +1,9 @@
-```admonish warning "Attention: Work in Progress!"
-This section is a work in progress, additional detail will be added
-```
+!!! warning "Attention: Work in Progress!"
+    This section is a work in progress, additional detail will be added
 
 # Departments
 
 Departments are categories that represent a specific type of gameplay. Each department has a clear area of relevance, for example: Engineering's gameplay focuses primarily on maintenance, repair and construction while security focuses on maintaining station order and responding to threats to the station/crew. 
-
-
 
 ## Gameplay Fantasy/Role
 

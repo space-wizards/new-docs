@@ -3,18 +3,17 @@
 
 **Time:** 23 November 2024
 
-```admonish info
+!!! info
+    **Attendees:**
+    - Vasilis (Myra)
+    - PJB
+    - Errant
+    - Julian
+    - faint
+    - Slam
+    - Slarti
+    - Keron
 
-**Attendees:**
-- Vasilis (Myra)
-- PJB
-- Errant
-- Julian
-- faint
-- Slam
-- Slarti
-- Keron
-```
 
 Notice: This meeting was recorded: 
 

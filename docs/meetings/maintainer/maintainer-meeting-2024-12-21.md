@@ -2,17 +2,16 @@
 
 **Time:** 21 December 2024
 
-```admonish info
-**Attendees:**
-- Vasilis (Myra)
-- EletroSR
-- Julian
-- Faint
-- Errant
-- Ed
-- notafet
-- ShadowCommander
-```
+!!! info
+    **Attendees:**
+    - Vasilis (Myra)
+    - EletroSR
+    - Julian
+    - Faint
+    - Errant
+    - Ed
+    - notafet
+    - ShadowCommander
 
 
 Notice: This meeting was recorded.

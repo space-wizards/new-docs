@@ -8,24 +8,23 @@ Entities can join a network and will be assigned a network address. These entiti
 ### Network ids:
 Device Net Ids are used to segregate devices into different sub networks. This is done for performance and organisational reasons and to prevent players from interacting with packets that are not supposed to be interacted with.
 
-```admonish warning
-Device net ids **do not** specify how a device connects to other devices (e.g wireless). Use the components for that.
-```
+!!! warning
+    Device net ids **do not** specify how a device connects to other devices (e.g wireless). Use the components for that.
 
- **0 - PRIVATE `netId: Private`**
-    This network is not supposed to be interacted with by players.
- 
- **1 - WIRED `netId: Wired`**
-    Used for wired networks. This is supposed to be used with the `WiredNetworkComponent` if the device doesn't use a custom device net id.
- 
- **2 - WIRELESS `netId: Wireless`**
-    Used for wireless networks. This is supposed to be used with the `WirelessNetworkComponent` if the device doesn't use a custom device net id.
-    
- **3 - ApcNet `netId: Apc`**
-    Used for wired networks that are limited to apc extension cables. E.g. light switches. This is supposed to be used with the `ApcNetworkComponent` if the device doesn't use a custom device net id.
+**0 - PRIVATE `netId: Private`**
+This network is not supposed to be interacted with by players.
 
- **4 - AtmosDevices `netId: AtmosDevices`**
-   Used for atmospherics devices like scrubbers to segregate them from other networks 
+**1 - WIRED `netId: Wired`**
+Used for wired networks. This is supposed to be used with the `WiredNetworkComponent` if the device doesn't use a custom device net id.
+
+**2 - WIRELESS `netId: Wireless`**
+Used for wireless networks. This is supposed to be used with the `WirelessNetworkComponent` if the device doesn't use a custom device net id.
+
+**3 - ApcNet `netId: Apc`**
+Used for wired networks that are limited to apc extension cables. E.g. light switches. This is supposed to be used with the `ApcNetworkComponent` if the device doesn't use a custom device net id.
+
+**4 - AtmosDevices `netId: AtmosDevices`**
+Used for atmospherics devices like scrubbers to segregate them from other networks 
 
 
 ## Network Connection Components
@@ -115,9 +114,8 @@ The range this connection sends and receives at.
 
 ### Apc Network Component
 
-```admonish danger
-It's very hard to prevent APCs from connection with each other during mapping and limiting an APC to a specific room or making sure all the devices you want are connected is difficult. This component might get removed in the future because of that.
-```
+!!! danger
+    It's very hard to prevent APCs from connection with each other during mapping and limiting an APC to a specific room or making sure all the devices you want are connected is difficult. This component might get removed in the future because of that.
 
 Allows devices send packets to each other as long as they are drawing power from the same APC.
   
@@ -136,9 +134,8 @@ components:
   
 ### Wired Network Component
 
-```admonish danger
-Currently it only checks if the devices are on the same grid. Behavior will be implemented in the future.
-```
+!!! danger
+    Currently it only checks if the devices are on the same grid. Behavior will be implemented in the future.
 
 <!--The wired network component connects to the wired device network, which currently uses power cables for connecting devices to each other.
 This means that every wired network connection that is connected to the same power source is on the same wired network.

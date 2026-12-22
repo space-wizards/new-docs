@@ -1,7 +1,7 @@
 ﻿# Maintainer Meeting (30 July 2022)
-```admonish info
-Any decisions taken in these notes may no longer be applicable.
-```
+!!! info
+    Any decisions taken in these notes may no longer be applicable.
+
 
 **Time:** 30 July 2022 18:00 UTC
 

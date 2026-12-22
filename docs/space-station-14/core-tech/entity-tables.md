@@ -18,15 +18,13 @@ However, they do not share the same variables.
 This version only supports a table and an offset, and not the separate lists and chance variable of the old system.
 The same effect can be achieved through the use of nested `GroupSelectors` with an overall `prob` definition and `weights` corresponding to the previous chances.
 
-### Example Syntax
+### Example: Syntax
 
-```admonish warning "Type Specification"
-When writing EntityTables, you must use the `!type:[Class Name]` syntax when you specify a selector.
-
-The one exception is `EntSelector`.
-Simply specifying the ID will cause the linter to assume the specified selector is an EntitySelector.
-This greatly reduces the yaml for large tables.
-```
+!!! warning "Type Specification"
+    When writing EntityTables, you must use the `!type:[Class Name]` syntax when you specify a selector.<br><br>
+    The one exception is `EntSelector`.<br>
+    Simply specifying the ID will cause the linter to assume the specified selector is an EntitySelector.<br>
+    This greatly reduces the yaml for large tables.
 
 Here is a reusable entity table prototype:
 ```yaml
@@ -44,7 +42,7 @@ Here is a reusable entity table prototype:
       prob: 0.5 # <-- This means there is a 50% chance that this selector will be used.
 ```
 
-Here's an example of one in-lined into an entity prototype:
+Here's an Example: of one in-lined into an entity prototype:
 ```yaml
 - type: entity
   id: ClosetFilled
@@ -82,7 +80,7 @@ Required.
 - **Amount:** A `NumberSelector` corresponding to how many of `Id` do you want to select.
 Defaults to 1 if nothing is specified.
 
-EX:
+Example:
 ```yml
 root:
 - id: PlushieLizard
@@ -102,7 +100,7 @@ root: !type:EntSelector
 Returns nothing. 
 This can be used in conjunction with `GroupSelector` for probability.
 
-EX:
+Example:
 ```yml
 containers:
 - storage: !type:NoneSelector
@@ -114,7 +112,7 @@ containers:
 
 - **Children:** A list of other EntityTableSelectors that will be selected from.
 
-EX:
+Example:
 ```yml
 root: !type:AllSelector
   children:
@@ -132,7 +130,7 @@ This makes picking multiple items from the pool as simple as increasing the valu
 
 - **Children:** A list of other EntityTableSelectors, one of which will be chosen and selected from based on chance and the selector's `Weight` value
 
-EX:
+Example:
 ```yml
 root: !type:GroupSelector
   children:
@@ -147,7 +145,7 @@ Since a table (or part of a table) can be specified as a prototype, using this a
 
 - **TableId:** The string ID of a EntityTableSelector. 
 
-EX:
+Example:
 ```yml
 - type: entityTable
   id: test
@@ -175,7 +173,7 @@ EX:
 
 - **Value:** Returns the specified value.
 
-EX:
+Example:
 ```yml
 amount: !type:ConstantNumberSelector
   value: 4
@@ -185,7 +183,7 @@ amount: !type:ConstantNumberSelector
 
 - **Range:** Returns a value within the specified range (inclusive on both sides)
 
-EX:
+Example:
 ```yml
 rolls: !type:RangeNumberSelector
   range: 6, 2019

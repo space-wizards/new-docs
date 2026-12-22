@@ -2,24 +2,23 @@
 
 **Time:** 1 March 2025
 
-```admonish info
-**Attendees:**
-- Myra
-- Errant
-- Julian
-- Scar
-- Simyon
-- Orks
-- Milon
-- Slam
-- Arshus
-- Keron
-- Geeky
-- notafet
-- Slartibartfest
-- Boaz
-- Chromiumboy
-```
+!!! info
+    **Attendees:**
+    - Myra
+    - Errant
+    - Julian
+    - Scar
+    - Simyon
+    - Orks
+    - Milon
+    - Slam
+    - Arshus
+    - Keron
+    - Geeky
+    - notafet
+    - Slartibartfest
+    - Boaz
+    - Chromiumboy
 
 This meeting was recorded:
 

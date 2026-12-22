@@ -2,19 +2,18 @@
 
 **Time:** 15 February 2025
 
-```admonish info
-**Attendees:**
-- Myra (Vasilis)
-- Errant
-- Simyon
-- Julian
-- Pancake
-- ElectroSR
-- Aeshus
-- Milon
-- Boaz
-- Slartibartfast
-```
+!!! info
+    **Attendees:**
+    - Myra (Vasilis)
+    - Errant
+    - Simyon
+    - Julian
+    - Pancake
+    - ElectroSR
+    - Aeshus
+    - Milon
+    - Boaz
+    - Slartibartfast
 
 This meeting was recorded:
 

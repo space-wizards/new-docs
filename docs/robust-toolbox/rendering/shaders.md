@@ -180,13 +180,11 @@ If this overlay is supposed to be always active, add it to `PostInit()` in `Cont
 
 # Testing and Debugging
 
-```admonish warning
-Test your shaders **both with and without compatibility mode**. You can turn on compatibility mode by launching the client with the `--cvar display.compat=true` argument.
-```
+!!! warning
+     Test your shaders **both with and without compatibility mode**. You can turn on compatibility mode by launching the client with the `--cvar display.compat=true` argument.
 
-```admonish info
-You can use the `/rldshader` command to reload the `.swsl` shaders without restarting the game. This means you can often use colour outputs to interactively debug shaders. 
-```
+!!! info
+    You can use the `/rldshader` command to reload the `.swsl` shaders without restarting the game. This means you can often use colour outputs to interactively debug shaders. 
 
 Unlike programs written in C#, shaders are compiled by your graphics driver at *run time*, which means that even simple syntax errors in shaders will **only show up when you start the client**.
 

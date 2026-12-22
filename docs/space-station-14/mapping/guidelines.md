@@ -1,8 +1,8 @@
 # PR Guildlines
 
-```admonish warning
-This is an old page, and hasn't been updated in over a year. It does not reflect the current state of the game and should be updated as soon as possible.
-The page will be updated by the mapping work group soon (tm).
+!!! warning
+    This is an old page, and hasn't been updated in over a year. It does not reflect the current state of the game and should be updated as soon as possible.<br>
+    The page will be updated by the mapping work group soon (tm).
 
 Until then, consult other mappers, people with the "Head Mapper" role, and the #cartography discord channel as for what content should be present in your map. **This should not be your sole source of information.**
 ```

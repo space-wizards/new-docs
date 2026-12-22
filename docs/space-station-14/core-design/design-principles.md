@@ -1,6 +1,5 @@
-```admonish warning "Attention: Outdated!"
-This doc has been deprecated by a general "Core Design" doc. This doc exists for archival purposes only!
-```
+!!! warning "Attention: Outdated!"
+    This doc has been deprecated by a general "Core Design" doc. This doc exists for archival purposes only!
 
 # Design Principles
 Here we go into more detail about each of SS14's Core Design Pillars by breaking them down further into design principles. Once again, these are not hard requirements, but expect to receive heavy scrutiny on your design if you aren't following these. 

@@ -1,17 +1,16 @@
 # Maintainer Meeting (15 March 2025)
 
-```admonish info
-- Myra
-- Errant
-- Simyon
-- Milon
-- Slam
-- Orks
-- Shadow
-- Crazybrain
-- Julian
-- Scar
-```
+!!! info
+    - Myra
+    - Errant
+    - Simyon
+    - Milon
+    - Slam
+    - Orks
+    - Shadow
+    - Crazybrain
+    - Julian
+    - Scar
 
 This meeting was recorded:
 

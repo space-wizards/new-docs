@@ -2,14 +2,11 @@
 This document states the guidelines for submitting changes to Atmospherics.
 Similar to but different from the project's Coding Conventions, atmoscode has special considerations that should be followed when making new features or writing bugfixes.
 
-```admonish question "But why?"
-Atmospherics has been in a rough state. It has been through several refactors, both by its original SS14 creator, and by other maintainers following suit.
-
-Major changes have been made that have silently broken core atmospherics features, which have impacted the overall game negatively to a point where poor design decisions were made to counteract the percieved effects.
-
-A recent effort is being undergone by Maintainers (mainly just me, Roomba) to fully redocument and write tests for Atmospherics.
-As such, these guidelines represent all of the lessons I have learned so far in fixing, maintaining, and expanding Atmospherics.
-```
+!!! question "But why?"
+    Atmospherics has been in a rough state. It has been through several refactors, both by its original SS14 creator, and by other maintainers following suit.<br>
+    Major changes have been made that have silently broken core atmospherics features, which have impacted the overall game negatively to a point where poor design decisions were made to counteract the percieved effects.<br>
+    A recent effort is being undergone by Maintainers (mainly just me, Roomba) to fully redocument and write tests for Atmospherics.<br>
+    As such, these guidelines represent all of the lessons I have learned so far in fixing, maintaining, and expanding Atmospherics.
 
 ## General Coding Conventions
 ### Re-assertions
@@ -184,6 +181,7 @@ Because of this, subsystems have to be mindful of how much time they've taken si
 
 This is commonly done via the simulation stopwatch in `AtmosphereSystem._simulationStopwatch`.
 Processing states will inspect this stopwatch every few seconds and yield if processing time exceeded the budget for the tick:
+
 ```csharp
 private bool ProcessHotspots(
     Entity<GridAtmosphereComponent, GasTileOverlayComponent, MapGridComponent, TransformComponent> ent)

@@ -2,18 +2,17 @@
 
 **Time:** 27 October 2024
 
-```admonish info
+!!! info
+    **Attendees:**
+    - Vasilis (Myra)
+    - PJB
+    - Jezithyr
+    - Slartibartfast
+    - Slam
+    - Julian
+    - Chief Engineer
+    - KeronSHB
 
-**Attendees:**
-- Vasilis (Myra)
-- PJB
-- Jezithyr
-- Slartibartfast
-- Slam
-- Julian
-- Chief Engineer
-- KeronSHB
-```
 
 Notice: This meeting was recorded:
 

@@ -1,8 +1,7 @@
 ﻿Maintainer Meeting Notes - Date: 16.10.2021
 =
-```admonish info
-Any decisions taken in these notes may no longer be applicable.
-```
+!!! info
+    Any decisions taken in these notes may no longer be applicable.
 
 Attendees:  
 PJB  
