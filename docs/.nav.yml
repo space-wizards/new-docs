@@ -29,10 +29,22 @@ nav:
       - UI And You:
         - "development/ss14-by-example/ui-and-you/*.md"
       - "development/ss14-by-example/*.md"
+    - Engine Tutorials:
+      - "development/engine-development/*.md"
   - Server Hosting:
     - "server-hosting/*"
   - Design Proposals:
     - "proposals/*/"
+  - Wizard's Den:
+    - General Staff:
+      - "wizards-den/general-staff/staff-policy.md"
+      - "wizards-den/general-staff/*"
+    - Maintainers:
+      - "wizards-den/maintainer/*.md"
+    - Administration:
+      - "wizards-den/admin/*"
+    - Moderation:
+      - "wizards-den/moderator/*.md"
   - Meetings:
     - Admin:
       - "meetings/admin/*.md"
