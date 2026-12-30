@@ -40,7 +40,7 @@
     - example: `foo_bar.baz`
 
 ## Obsolete freeze | PJB
-![obsoletefreeze.png](../assets/images/maintainer-meetings/2023-06-10/obsoletefreeze.png)
+![obsoletefreeze.png](../../../assets/images/maintainer-meetings/2023-06-10/obsoletefreeze.png)
 
 - Fucking fix the code reeee
 - **"Just don't obsolete anything that's on the tier of `.Owner` for now probably"**

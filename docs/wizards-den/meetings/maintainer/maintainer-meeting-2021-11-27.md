@@ -31,7 +31,7 @@ Sloth
 
 From https://docs.spacestation14.io/en/maintainer-meetups/secret/2021-10-30-meetup
 (Also here now! https://github.com/space-wizards/space-station-14/issues/5542)
-![prgithubbot.png](../assets/images/maintainer-meetings/2021-11-27/prgithubbot.png)
+![prgithubbot.png](../../../assets/images/maintainer-meetings/2021-11-27/prgithubbot.png)
 
 We need a knowledgebase, so contribs can find everything important at once.
 
@@ -49,7 +49,7 @@ We need to:
 
 # Making Transform not required for entities | Vera
 - for serialization
-  ![forserialization.png](../assets/images/maintainer-meetings/2021-11-27/forserialization.png)
+  ![forserialization.png](../../../assets/images/maintainer-meetings/2021-11-27/forserialization.png)
 
 - free VV, no extra work IT ALREADY WORKS!!!!
 - whats
@@ -83,7 +83,7 @@ to sum it up: dont allow to send, notify admins, give them a popups
     - the roadmap is at worst 2 weeks out of date
 
 # ComponentProtoName attribute | Sloth
-![componentprotoname.png](../assets/images/maintainer-meetings/2021-11-27/componentprotoname.png)
+![componentprotoname.png](../../../assets/images/maintainer-meetings/2021-11-27/componentprotoname.png)
 
 # Stable/bleeding edge branches | Mirror
 - where is mirror, wake her up!!!!!

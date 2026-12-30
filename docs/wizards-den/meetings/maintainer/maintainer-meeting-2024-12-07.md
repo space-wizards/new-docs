@@ -17,7 +17,7 @@ Notice: This meeting was recorded:
 {% embed youtube id="P0OLTfBTTVM" loading="lazy" %}
 
 # No topics?
-![notopics.png](../assets/images/maintainer-meetings/2024-12-07/notopics.png)
+![notopics.png](../../../assets/images/maintainer-meetings/2024-12-07/notopics.png)
 
 ## Stable review
 Here the usual list of new features. Mapping changes, bugfixes, refactors and code cleanup are not included.

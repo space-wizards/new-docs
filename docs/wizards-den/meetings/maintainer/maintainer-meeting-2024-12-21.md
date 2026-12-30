@@ -20,7 +20,7 @@ Notice 2: Myra is stupid and forgot to unmute her mic in OBS. Also the voice is 
 {% embed youtube id="APv7tDdkTg8" loading="lazy" %}
 
 # No topics?
-![notopics.png](../assets/images/maintainer-meetings/2024-12-07/notopics.png)
+![notopics.png](../../../assets/images/maintainer-meetings/2024-12-07/notopics.png)
 
 ## Stable review
 Here the usual list of new features. Mapping changes, bugfixes, refactors and code cleanup are not included.

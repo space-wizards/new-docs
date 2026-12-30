@@ -44,8 +44,8 @@ In the future merge VV with a generic inspector in the engine
 # Admin Logs | DrSmugleaf
 Vibechecking smugs work :yay:
 - PJB are you happy:
-  ![logentryupdate.png](../assets/images/maintainer-meetings/2021-11-13/logentryupdate.png)
-  ![logentryupdate.png](../assets/images/maintainer-meetings/2021-11-13/thatsprettybased.png)
+  ![logentryupdate.png](../../../assets/images/maintainer-meetings/2021-11-13/logentryupdate.png)
+  ![logentryupdate.png](../../../assets/images/maintainer-meetings/2021-11-13/thatsprettybased.png)
 
 Make a log entry have multiple types
 Filter by these types (be able to do and)
@@ -95,8 +95,8 @@ Proposals:
 
 We need a vibe check on how examining works in SS13
 
-![2021-11-13-examine-1.png](../assets/images/maintainer-meetings/2021-11-13/2021-11-13-examine-1.png)
-![2021-11-13-examine-2.png](../assets/images/maintainer-meetings/2021-11-13/2021-11-13-examine-2.png)
+![2021-11-13-examine-1.png](../../../assets/images/maintainer-meetings/2021-11-13/2021-11-13-examine-1.png)
+![2021-11-13-examine-2.png](../../../assets/images/maintainer-meetings/2021-11-13/2021-11-13-examine-2.png)
 
 # Revert .NET 6 | PJB
 - It wasn't a joke...

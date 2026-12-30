@@ -60,18 +60,18 @@ Spawning the station rotated to better spot obvious rotation bugs
 
 Windows:
 
-![windows-confirm-prompt.png](../assets/images/maintainer-meetings/2021-10-16/windows-confirm-prompt.png)
+![windows-confirm-prompt.png](../../../assets/images/maintainer-meetings/2021-10-16/windows-confirm-prompt.png)
 
 MacOS:
-![macosprompt.png](../assets/images/maintainer-meetings/2021-10-16/macosprompt.png)
+![macosprompt.png](../../../assets/images/maintainer-meetings/2021-10-16/macosprompt.png)
 
 Ubuntu:
 
-![ubuntuprompt.png](../assets/images/maintainer-meetings/2021-10-16/ubuntuprompt.png)
+![ubuntuprompt.png](../../../assets/images/maintainer-meetings/2021-10-16/ubuntuprompt.png)
 
 KDE:
 
-![yesno.png](../assets/images/maintainer-meetings/2021-10-16/yesno.png)
+![yesno.png](../../../assets/images/maintainer-meetings/2021-10-16/yesno.png)
 
 - have a simplified way to create them
     - pjb hates em. "really does not like them" extreme hatred "input dialogs everywhere"
@@ -81,7 +81,7 @@ KDE:
     - just saw a blue vera gradient in pjb's krita recent files, d'aw.
 
 - solution: have "popups" that expand out of stuff like the examine window or:
-  ![popupexample.png](../assets/images/maintainer-meetings/2021-10-16/popupexample.png)
+  ![popupexample.png](../../../assets/images/maintainer-meetings/2021-10-16/popupexample.png)
 
 
 #### This is already in, woo

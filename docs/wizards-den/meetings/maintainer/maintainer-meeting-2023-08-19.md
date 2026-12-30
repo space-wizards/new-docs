@@ -57,7 +57,7 @@ Comments:
 
 ---
 
-- ![dataobject.png](../assets/images/maintainer-meetings/2023-08-19/dataobject.png)
+- ![dataobject.png](../../../assets/images/maintainer-meetings/2023-08-19/dataobject.png)
 - **(Make it some base type other than object, figure out how to do automatic merging behavior)**
 - Idea is this data object would be copied
 

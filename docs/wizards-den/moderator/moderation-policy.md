@@ -2,7 +2,7 @@
 
 This is the policy that all moderators are expected to follow when it comes to behavior and responsibilities.
 
-This policy applies in addition to the [General Staff](../staff-policy.md) policy.
+This policy applies in addition to the [General Staff](../general-staff/staff-policy.md) policy.
 
 ## Core Responsibilities
 

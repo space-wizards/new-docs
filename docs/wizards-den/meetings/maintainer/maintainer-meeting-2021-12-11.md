@@ -178,7 +178,7 @@ Silver
 - 1:1 component:system is ass
     - vera was right about atmospheresystem handling every pipe device
 
-![whenthe.gif](../assets/images/maintainer-meetings/2021-12-11/whenthe.gif)
+![whenthe.gif](../../../assets/images/maintainer-meetings/2021-12-11/whenthe.gif)
 
 
 

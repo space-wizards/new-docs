@@ -33,7 +33,7 @@ Answer:
 
 
 ## Long term map maintenance tools | moony
-![entitychange.png](../assets/images/maintainer-meetings/2022-04-30/entitychange.png)
+![entitychange.png](../../../assets/images/maintainer-meetings/2022-04-30/entitychange.png)
 - Fixing the mapping merge driver
     - Rewrite it atop the testing framework?
 - Automated YAML and entity migrations
@@ -44,7 +44,7 @@ Answer:
     - BYOND's map editor asks you for new paths (like entity prototype IDs) for missing things
     - tbh this goes for a lot of things about mapping rn
 - Entity UID consistency system on map is broken right now, needs fixing
-    - 1 entity getting changed -> ![entitychange.png](../assets/images/maintainer-meetings/2022-04-30/entitychange.png) ungabunga change go brr SO TRUE BESTEI
+    - 1 entity getting changed -> ![entitychange.png](../../../assets/images/maintainer-meetings/2022-04-30/entitychange.png) ungabunga change go brr SO TRUE BESTEI
 - Migrations are like scripts more than like prototypes. Does it make sense to keep them in the prototypes folder?
     - For complex C# based ones it'd be necessary for them to remain compiled in?
 

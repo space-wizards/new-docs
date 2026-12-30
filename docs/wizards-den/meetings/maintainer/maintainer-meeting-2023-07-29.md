@@ -28,7 +28,7 @@
     * What is contraband, specifically what is non-stealth contraband
         * This is info for the antag player (in the item status box), so people realize what they're buying is contraband.
         * **Silly stuff like syndicate balloon isn't really contraband: security can't assume you're a traitor.**
-        * ![contraband.png](../assets/images/maintainer-meetings/2023-07-29/contraband.png)
+        * ![contraband.png](../../../assets/images/maintainer-meetings/2023-07-29/contraband.png)
         * **No explicit indication for obvious crap like emag, power sink, etc. Players should use their brain, but do have good descriptions for it.**
     * What are high value items, things that shouldn't be given away by heads
         * People don't realize you can't *just* give the hypospray away.

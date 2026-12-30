@@ -140,7 +140,7 @@ ok epin merge
         - See [the FAQ for the full explanation](https://forum.spacestation14.io/index.php?/topic/48-information-faq/)
     - Is PJB a furry?
         - >looks at own avatar on discord
-          - ![walterwhite.png](../assets/images/maintainer-meetings/2022-01-08/walterwhite.png)
+          - ![walterwhite.png](../../../assets/images/maintainer-meetings/2022-01-08/walterwhite.png)
 - We support species.
 - We support species at roundstart (when moony PRs it)
 - Review species case by case, same as everything else.
