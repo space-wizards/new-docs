@@ -25,6 +25,9 @@ nav:
   - Space Station 14:
     - "space-station-14/index.md"
     - "space-station-14/*"
+    - Legacy Design Proposals:
+      - "space-station-14/proposals/index.md"
+      - "space-station-14/proposals/*/"
   - Developer Tutorials:
     - development/tutorial/how-to-code.md
     - development/tutorial/setup-dev-env.md
@@ -49,8 +52,6 @@ nav:
   - Server Hosting:
     - "server-hosting/index.md"
     - "server-hosting/*"
-  - Design Proposals:
-    - "proposals/*/"
   - Wizard's Den:
     - General Staff:
       - "wizards-den/general-staff/staff-policy.md"
