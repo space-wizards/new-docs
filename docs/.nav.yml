@@ -2,32 +2,33 @@ sort:
   by: path
 nav:
   - Home: index.md
+  - Space Station 14:
+    - "space-station-14/index.md"
+    - glob: "space-station-14/*"
+      ignore: "space-station-14/proposals"
+    - Legacy Design Proposals:
+      - "space-station-14/proposals/index.md"
+      - "space-station-14/proposals/*"
   - Robust Toolbox:
     - "robust-toolbox/index.md"
     - "robust-toolbox/*.md"
     - Netcode:
-      - "robust-toolbox/netcode/*.md"
+        - "robust-toolbox/netcode/*.md"
     - Rendering:
-      - "robust-toolbox/rendering/*.md"
+        - "robust-toolbox/rendering/*.md"
     - Specifications:
-      - "robust-toolbox/specifications/*.md"
+        - "robust-toolbox/specifications/*.md"
     - Toolshed:
-      - "robust-toolbox/toolshed/index.md"
-      - "robust-toolbox/toolshed/*.md"
+        - "robust-toolbox/toolshed/index.md"
+        - "robust-toolbox/toolshed/*.md"
     - Transform:
-      - "robust-toolbox/transform/*.md"
+        - "robust-toolbox/transform/*.md"
     - User Interface:
-      - "robust-toolbox/user-interface/index.md"
-      - "robust-toolbox/user-interface/*.md"
+        - "robust-toolbox/user-interface/index.md"
+        - "robust-toolbox/user-interface/*.md"
     - Other Projects:
-      - Launcher:
-        - "robust-toolbox/other-projects/launcher/*.md"
-  - Space Station 14:
-    - "space-station-14/index.md"
-    - "space-station-14/*"
-    - Legacy Design Proposals:
-      - "space-station-14/proposals/index.md"
-      - "space-station-14/proposals/*"
+        - Launcher:
+            - "robust-toolbox/other-projects/launcher/*.md"
   - Developer Tutorials:
     - development/tutorial/how-to-code.md
     - development/tutorial/setup-dev-env.md
