@@ -1,18 +1,18 @@
 # Maintainer Meeting (6 December 2025)
 
-```admonish info
-**Attendees:**
-- ArtisticRoomba
-- Skan
-- Ada
-- Slartibartfast
-- Princess Cheeseballs
-- Scar
-- Myra
-- Spanky
-- Tiniest Shark
-- The quiet one
-```
+!!! info
+
+    **Attendees:**
+    - ArtisticRoomba
+    - Skan
+    - Ada
+    - Slartibartfast
+    - Princess Cheeseballs
+    - Scar
+    - Myra
+    - Spanky
+    - Tiniest Shark
+    - The quiet one
 
 This meeting was recorded:
 
@@ -45,18 +45,18 @@ This meeting was recorded:
 
 ## Stable review
 
-```admonish info
-Write your name here if you read this list fully.
-**I checked this PR list:**
-- ScarKy0
-- Princess
-- Southbridge
-- aada
-- Errant
-- Tiniest Shark
-- Slam
-- Slarti
-```
+!!! info
+
+    Write your name here if you read this list fully.
+    **I checked this PR list:**
+    - ScarKy0
+    - Princess
+    - Southbridge
+    - aada
+    - Errant
+    - Tiniest Shark
+    - Slam
+    - Slarti
 
 - [41494](https://github.com/space-wizards/space-station-14/pull/41494) Add admin antag control command for making people into Wizards
 - [41518](https://github.com/space-wizards/space-station-14/pull/41518) Give Rust Removal a shorter Doafter (#770)

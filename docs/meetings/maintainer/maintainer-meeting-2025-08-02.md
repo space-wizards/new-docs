@@ -1,18 +1,17 @@
 # Maintainer Meeting (2 August 2025)
 
-```admonish info
+!!! info
 
-**Attendees:**
-- Errant
-- ArtisticRoomba
-- Myra
-- Fildrance
-- Slam
-- Tiniest Shark
-- Slartibartfast
-- ScarKy0
-- Notafet
-```
+    **Attendees:**
+    - Errant
+    - ArtisticRoomba
+    - Myra
+    - Fildrance
+    - Slam
+    - Tiniest Shark
+    - Slartibartfast
+    - ScarKy0
+    - Notafet
 
 This meeting was recorded:
 

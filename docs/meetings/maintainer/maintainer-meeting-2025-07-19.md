@@ -1,13 +1,12 @@
 # Maintainer Meeting (19 July 2025)
 
-```admonish info
+!!! info
 
-**Attendees:**
-- Myra
-- Slam
-- Orks
-- Fildrance
-```
+    **Attendees:**
+    - Myra
+    - Slam
+    - Orks
+    - Fildrance
 
 This meeting was recorded:
 

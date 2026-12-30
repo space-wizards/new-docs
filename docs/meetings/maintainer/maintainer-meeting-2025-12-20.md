@@ -1,16 +1,16 @@
 # Maintainer Meeting (20 December 2025)
 
-```admonish info
-**Attendees:**
-- Simyon
-- Princess_Chzblz
-- ScarKy0
-- notafet
-- ArtisticRoomba
-- Julian
-- Errant
-- Fildrance
-```
+!!! info
+
+    **Attendees:**
+    - Simyon
+    - Princess_Chzblz
+    - ScarKy0
+    - notafet
+    - ArtisticRoomba
+    - Julian
+    - Errant
+    - Fildrance
 
 This meeting was recorded:
 
@@ -46,16 +46,16 @@ The Engineering/Atmospherics Workgroup would like to test YAML gas reactions on 
 
 ## Stable review
 
-```admonish info
-Write your name here if you read this list fully.
-**I checked this PR list:**
-- Princess
-- Beck
-- iaada
-- Slarti
-- Tiniest Shark
-- Simyon
-```
+!!! info
+
+    Write your name here if you read this list fully.
+    **I checked this PR list:**
+    - Princess
+    - Beck
+    - iaada
+    - Slarti
+    - Tiniest Shark
+    - Simyon
 
 - [41783](https://github.com/space-wizards/space-station-14/pull/41783) Soap, Banana peel, and Slip entity tables
 - [41840](https://github.com/space-wizards/space-station-14/pull/41840) Toys entity tables

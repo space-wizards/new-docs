@@ -1,22 +1,20 @@
 # Maintainer Meeting (30 August 2025)
 
-```admonish info
+!!! info
 
-**Attendees:**
-- Errant
-- ArtisticRoomba
-- Scarky0
-- Miss Nanotrasen
-- [REDACTED]
-- Slarti
-- Slam
-- Nik
-- Julian
-- Princess Cheeseballs
-- Southbridge
-- Tiniest Shark
-
-```
+    **Attendees:**
+    - Errant
+    - ArtisticRoomba
+    - Scarky0
+    - Miss Nanotrasen
+    - [REDACTED]
+    - Slarti
+    - Slam
+    - Nik
+    - Julian
+    - Princess Cheeseballs
+    - Southbridge
+    - Tiniest Shark
 
 This meeting was recorded:
 
@@ -24,18 +22,16 @@ This meeting was recorded:
 
 ## Stable review
 
-```admonish info
+!!! info
 
-Write your name here if you read this list fully.
-**I checked this PR list:**
-- Slarti
-- Princess
-- Southbridge
-- ScarKy0
-- Tiniest Shark
-- Actionman
-
-```
+    Write your name here if you read this list fully.
+    **I checked this PR list:**
+    - Slarti
+    - Princess
+    - Southbridge
+    - ScarKy0
+    - Tiniest Shark
+    - Actionman
 
 - [37783](https://github.com/space-wizards/space-station-14/pull/37783) Multiantag Gamemode
 - [39902](https://github.com/space-wizards/space-station-14/pull/39902) Remove the dynamic game mode from player votes
@@ -118,6 +114,6 @@ Worth mentioning:
         -  Slam: I go through all the trouble to be hired by Security as II only for Shiva to cheatclient me :(((  (this actually happened)
     - I made a PR [39963](https://github.com/space-wizards/space-station-14/pull/39963)
 
-```admonish info
-Weeks without non-squashed merges: 0 :cry:
-```
+!!! info
+    Weeks without non-squashed merges: 0 :cry:
+

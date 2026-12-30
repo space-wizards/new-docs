@@ -1,20 +1,18 @@
 # Maintainer Meeting (17 January 2026)
 
-```admonish info
+!!! info
 
-**Attendees:**
-- Errant
-- Roomba
-- Princess chzbls
-- Myra
-- PJB
-- Akesima
-- Scarky0
-- Slam
-- Simyon
-- Julian
-
-```
+    **Attendees:**
+    - Errant
+    - Roomba
+    - Princess chzbls
+    - Myra
+    - PJB
+    - Akesima
+    - Scarky0
+    - Slam
+    - Simyon
+    - Julian
 
 This meeting was recorded:
 
@@ -95,17 +93,15 @@ Until such a discussion can be had, the PR should be reverted.
 
 ## Stable review
 
-```admonish info
+!!! info
 
-Write your name here if you read this list fully.
-**I checked this PR list:**
-- Errant
-- ScarKy0
-- Tiniest Shark
-- Biggest Slam
-- Princess
-
-```
+    Write your name here if you read this list fully.
+    **I checked this PR list:**
+    - Errant
+    - ScarKy0
+    - Tiniest Shark
+    - Biggest Slam
+    - Princess
 
 
 

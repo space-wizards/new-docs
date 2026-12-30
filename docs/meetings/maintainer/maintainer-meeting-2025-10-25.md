@@ -1,23 +1,21 @@
 # Maintainer Meeting (25 October 2025)
 
-```admonish info
+!!! info
 
-**Attendees:**
-- Myra
-- Simyon
-- PJB
-- Errant
-- Scar
-- Julian
-- Ada
-- Tiniest shark
-- Slarti
-- Princess cheeseballs
-- Orks
-- Slam
-- Roomba
-
-```
+    **Attendees:**
+    - Myra
+    - Simyon
+    - PJB
+    - Errant
+    - Scar
+    - Julian
+    - Ada
+    - Tiniest shark
+    - Slarti
+    - Princess cheeseballs
+    - Orks
+    - Slam
+    - Roomba
 
 This meeting was recorded:
 
@@ -79,21 +77,19 @@ The document can be found [here](https://github.com/space-wizards/docs/pull/537)
 
 ## Stable review
 
-```admonish info
+!!! info
 
-Write your name here if you read this list fully.
-**I checked this PR list:**
-- Slam
-- ScarKy0
-- Errant
-- Slarti
-- Princess
-- Myra
-- aada
-- Emo
-- Tiniest Shark
-
-```
+    Write your name here if you read this list fully.
+    **I checked this PR list:**
+    - Slam
+    - ScarKy0
+    - Errant
+    - Slarti
+    - Princess
+    - Myra
+    - aada
+    - Emo
+    - Tiniest Shark
 
 - [32537](https://github.com/space-wizards/space-station-14/pull/32537) Slime organs metabolizing slime restores blood level + halves slime hunger satiation when consumed by a slime organ
     - `Errant`: That is one of the titles ever. Don't be affraid to edit the PR text before merging, if it needs a touch-up

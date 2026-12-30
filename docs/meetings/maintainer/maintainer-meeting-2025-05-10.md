@@ -1,21 +1,20 @@
 # Maintainer Meeting (10 May 2025)
 
-```admonish info
+!!! info
 
-**Attendees:**
-- Myra
-- Errant
-- Simyon
-- PJB
-- Orks
-- Slamn
-- [REDACTED] (Welcome)
-- Roomba
-- Shadowcommander
-- Slart
-- Eletro
-- Fildrance
-```
+    **Attendees:**
+    - Myra
+    - Errant
+    - Simyon
+    - PJB
+    - Orks
+    - Slamn
+    - [REDACTED] (Welcome)
+    - Roomba
+    - Shadowcommander
+    - Slart
+    - Eletro
+    - Fildrance
 
 This meeting was recorded:
 

@@ -1,19 +1,17 @@
 # Maintainer Meeting (13 September 2025)
 
-```admonish info
+!!! info
 
-**Attendees:**
-- Myra
-- ArtisticRoomba
-- Errant
-- Scarky0
-- Slarti
-- Simyon
-- Tiniest shark 
-- Slam
-- Julian
-
-```
+    **Attendees:**
+    - Myra
+    - ArtisticRoomba
+    - Errant
+    - Scarky0
+    - Slarti
+    - Simyon
+    - Tiniest shark 
+    - Slam
+    - Julian
 
 This meeting was recorded:
 

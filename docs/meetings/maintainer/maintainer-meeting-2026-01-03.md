@@ -1,16 +1,16 @@
 # Maintainer Meeting (3 Janurary 2026)
 
-```admonish info
-**Attendees:**
-- Slam
-- Errant
-- Scar
-- Myra
-- Slarti
-- Akesi ma
-- Karon
-- Princess Cheeseballs
-```
+!!! info
+
+    **Attendees:**
+    - Slam
+    - Errant
+    - Scar
+    - Myra
+    - Slarti
+    - Akesi ma
+    - Karon
+    - Princess Cheeseballs
 
 This meeting was recorded:
 
@@ -60,17 +60,17 @@ See the message line [here](https://discord.com/channels/310555209753690112/9004
 
 ## Stable review
 
-```admonish info
-Write your name here if you read this list fully.
-**I checked this PR list:**
-- Princess
-- Roomba
-- Errant
-- iaada
-- Tiniest Shark
-- [REDACTED]
-- Slam
-```
+!!! info
+
+    Write your name here if you read this list fully.
+    **I checked this PR list:**
+    - Princess
+    - Roomba
+    - Errant
+    - iaada
+    - Tiniest Shark
+    - [REDACTED]
+    - Slam
 
 - [41884 ](https://github.com/space-wizards/space-station-14/pull/41884) Re-work Arrivals Shuttle to have un-interactable substation and APC
 - [33157](https://github.com/space-wizards/space-station-14/pull/33157)  Rebalance the Ghost Role Raffles

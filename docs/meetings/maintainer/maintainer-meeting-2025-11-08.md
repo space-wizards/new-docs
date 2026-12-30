@@ -1,18 +1,16 @@
 # Maintainer Meeting (8 November 2025)
 
-```admonish info
+!!! info
 
-**Attendees:**
-- Slarti
-- Errant
-- Scar
-- Myra
-- ada
-- Tiniest shark
-- Keron
-- Princess Cheezeballs
-
-```
+    **Attendees:**
+    - Slarti
+    - Errant
+    - Scar
+    - Myra
+    - ada
+    - Tiniest shark
+    - Keron
+    - Princess Cheezeballs
 
 This meeting was recorded:
 
@@ -35,20 +33,18 @@ If no major issues are brought up we will probably call a vote by the end of the
 
 ## Stable review
 
-```admonish info
+!!! info
 
-Write your name here if you read this list fully.
-**I checked this PR list:**
-- Slarti
-- Slam (will be absent from meeting)
-- aada
-- Princess
-- Tiniest Shark
-- Errant
-- Myra
-- Scar
-
-```
+    Write your name here if you read this list fully.
+    **I checked this PR list:**
+    - Slarti
+    - Slam (will be absent from meeting)
+    - aada
+    - Princess
+    - Tiniest Shark
+    - Errant
+    - Myra
+    - Scar
 
 - [#39212](https://github.com/space-wizards/space-station-14/pull/39212) Gas recycler tweaks
 - [#40820](https://github.com/space-wizards/space-station-14/pull/40820) Space Carp are fireproof now

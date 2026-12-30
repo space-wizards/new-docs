@@ -1,23 +1,21 @@
 # Maintainer Meeting (16 August 2025)
 
-```admonish info
+!!! info
 
-**Attendees:**
-- Scar
-- Myra
-- Simyon
-- Slam
-- Orks
-- Errant
-- Slarti
-- Princess_Chzblz
-- Julian
-- Tiniest Shark
-- Fildrance
-- Keron
-- Shadowcommander
-
-```
+    **Attendees:**
+    - Scar
+    - Myra
+    - Simyon
+    - Slam
+    - Orks
+    - Errant
+    - Slarti
+    - Princess_Chzblz
+    - Julian
+    - Tiniest Shark
+    - Fildrance
+    - Keron
+    - Shadowcommander
 
 This meeting was recorded:
 
@@ -42,22 +40,20 @@ This meeting was recorded:
 
 ## Stable review
 
-```admonish info
+!!! info
 
-Write your name here if you read this list fully.
-**I checked this PR list:**
-- Slarti
-- Princess
-- Scar
-- Southbridge
-- Tiniest Shark
-- Slam
-- Errant
-- beck
-- Simyon (i spedran this)
-- Myra
-
-```
+    Write your name here if you read this list fully.
+    **I checked this PR list:**
+    - Slarti
+    - Princess
+    - Scar
+    - Southbridge
+    - Tiniest Shark
+    - Slam
+    - Errant
+    - beck
+    - Simyon (i spedran this)
+    - Myra
 
 - [39308](https://github.com/space-wizards/space-station-14/pull/39308) Renames slugcat jelly-donuts to scurret jelly-donuts
     - `Simyon`: I am deeply sad

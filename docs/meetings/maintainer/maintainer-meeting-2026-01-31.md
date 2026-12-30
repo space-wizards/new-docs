@@ -1,16 +1,15 @@
 # Maintainer Meeting (31 January 2026)
 
-```admonish info
+!!! info
 
-**Attendees:**
-- Princess Cheeseballs
-- Myra
-- Slam
-- Ada
-- Tiniest shark
-- akesima
-- Orks
-```
+    **Attendees:**
+    - Princess Cheeseballs
+    - Myra
+    - Slam
+    - Ada
+    - Tiniest shark
+    - akesima
+    - Orks
 
 This meeting was recorded:
 
@@ -24,18 +23,17 @@ Follow this template please, two hashtags for h2, bellow it goes the details.
 
 ## Stable review
 
-```admonish info
+!!! info
 
-Write your name here if you read this list fully.
-**I checked this PR list:**
-- Princess
-- ScarKy0
-- Slam
-- iaada
-- Tiniest Shark
-- Errant
-- [REDACTED]
-```
+    Write your name here if you read this list fully.
+    **I checked this PR list:**
+    - Princess
+    - ScarKy0
+    - Slam
+    - iaada
+    - Tiniest Shark
+    - Errant
+    - [REDACTED]
 
 - [39684](https://github.com/space-wizards/space-station-14/pull/39684) Camera map
 - [42019](https://github.com/space-wizards/space-station-14/pull/42019) Add Mortar and Handheld Juicer

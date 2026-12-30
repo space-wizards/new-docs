@@ -1,22 +1,21 @@
 # Maintainer Meeting (7 June 2025)
 
-```admonish info
+!!! info
 
-**Attendees:**
-- Simyon
-- Errant
-- EMO
-- Scar
-- Slam
-- Fildrance
-- Tiniest Shark (Audience)
-- PJB (Audience)
-- Roomba
-- Notafet
-- Slarti
-- Chromiumboy
-- Tayrthan
-```
+    **Attendees:**
+    - Simyon
+    - Errant
+    - EMO
+    - Scar
+    - Slam
+    - Fildrance
+    - Tiniest Shark (Audience)
+    - PJB (Audience)
+    - Roomba
+    - Notafet
+    - Slarti
+    - Chromiumboy
+    - Tayrthan
 
 This meeting was recorded:
 

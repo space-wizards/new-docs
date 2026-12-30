@@ -1,20 +1,19 @@
 # Maintainer Meeting (5 July 2025)
 
-```admonish info
+!!! info
 
-**Attendees:**
-- Errant
-- Simyon
-- Scar
-- Myra
-- Slam
-- Tiniest Shark
-- Notafet
-- Slarti
-- Julian
-- Fildrance
-- Tayrtahn
-```
+    **Attendees:**
+    - Errant
+    - Simyon
+    - Scar
+    - Myra
+    - Slam
+    - Tiniest Shark
+    - Notafet
+    - Slarti
+    - Julian
+    - Fildrance
+    - Tayrtahn
 
 This meeting was recorded:
 

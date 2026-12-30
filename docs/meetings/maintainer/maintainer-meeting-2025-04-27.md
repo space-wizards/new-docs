@@ -1,15 +1,14 @@
 # Maintainer Meeting (27 April 2025)
 
-```admonish info
+!!! info
 
-- Myra
-- EmoGarbage
-- Scar
-- Orks
-- Milon
-- PJB
-- Roomba
-```
+    - Myra
+    - EmoGarbage
+    - Scar
+    - Orks
+    - Milon
+    - PJB
+    - Roomba
 
 This meeting was recorded:
 

@@ -1,11 +1,11 @@
 # Maintainer Meeting (22 November 2025)
 
-```admonish info
-**Attendees:**
-- PJB
-- Errant
-- Slartibartfast
-```
+!!! info
+
+    **Attendees:**
+    - PJB
+    - Errant
+    - Slartibartfast
 
 This meeting was recorded:
 
@@ -18,17 +18,17 @@ Follow this template please, two hashtags for h2, bellow it goes the details.
 
 ## Stable review
 
-```admonish info
-Write your name here if you read this list fully.
-**I checked this PR list:**
-- Myra
-- Scar
-- Princess
-- aada
-- Errant
-- Slarti
-- Tiniest Shark
-```
+!!! info
+
+    Write your name here if you read this list fully.
+    **I checked this PR list:**
+    - Myra
+    - Scar
+    - Princess
+    - aada
+    - Errant
+    - Slarti
+    - Tiniest Shark
 
 - [41256](https://github.com/space-wizards/space-station-14/pull/41256) Gravity Generators cannot be unanchored while active
 - [41365](https://github.com/space-wizards/space-station-14/pull/41365) Remove wizards healing wand for the random magic item spell
