@@ -61,8 +61,8 @@ nav:
       - "wizards-den/admin/*"
     - Moderation:
       - "wizards-den/moderator/*.md"
-  - Meetings:
-    - Admin:
-      - "meetings/admin/*.md"
-    - Maintainer:
-      - "meetings/maintainer/*.md"
+    - Meetings:
+      - Admin:
+        - "wizards-den/meetings/admin/*.md"
+      - Maintainer:
+        - "wizards-den/meetings/maintainer/*.md"
