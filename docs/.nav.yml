@@ -3,6 +3,7 @@ sort:
 nav:
   - Home: index.md
   - Robust Toolbox:
+    - "robust-toolbox/index.md"
     - "robust-toolbox/*.md"
     - Netcode:
       - "robust-toolbox/netcode/*.md"
@@ -22,6 +23,7 @@ nav:
       - Launcher:
         - "robust-toolbox/other-projects/launcher/*.md"
   - Space Station 14:
+    - "space-station-14/index.md"
     - "space-station-14/*"
   - Developer Tutorials:
     - development/tutorial/how-to-code.md
@@ -45,6 +47,7 @@ nav:
     - Engine Tutorials:
       - "development/engine-development/*.md"
   - Server Hosting:
+    - "server-hosting/index.md"
     - "server-hosting/*"
   - Design Proposals:
     - "proposals/*/"
