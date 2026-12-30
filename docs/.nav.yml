@@ -27,7 +27,7 @@ nav:
     - "space-station-14/*"
     - Legacy Design Proposals:
       - "space-station-14/proposals/index.md"
-      - "space-station-14/proposals/*/"
+      - "space-station-14/proposals/*"
   - Developer Tutorials:
     - development/tutorial/how-to-code.md
     - development/tutorial/setup-dev-env.md
