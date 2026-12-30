@@ -8,6 +8,8 @@ nav:
       - "robust-toolbox/netcode/*.md"
     - Rendering:
       - "robust-toolbox/rendering/*.md"
+    - Specifications:
+      - "robust-toolbox/specifications/*.md"
     - Toolshed:
       - "robust-toolbox/toolshed/index.md"
       - "robust-toolbox/toolshed/*.md"
@@ -16,12 +18,18 @@ nav:
     - User Interface:
       - "robust-toolbox/user-interface/index.md"
       - "robust-toolbox/user-interface/*.md"
+    - Other Projects:
+      - Launcher:
+        - "robust-toolbox/other-projects/launcher/*.md"
   - Space Station 14:
     - "space-station-14/*"
   - Developer Tutorials:
     - development/tutorial/how-to-code.md
     - development/tutorial/setup-dev-env.md
     - development/tutorial/git-for-ss14.md
+    - Information For Contributors:
+      - "development/contributor-info/beginner-faq.md"
+      - "development/contributor-info/*.md"
     - SS14 By Example:
       - "development/ss14-by-example/index.md"
       - Making A Sprite Dynamic:
@@ -29,6 +37,11 @@ nav:
       - UI And You:
         - "development/ss14-by-example/ui-and-you/*.md"
       - "development/ss14-by-example/*.md"
+    - Specific Tutorials:
+      - Guide To Editing Docs:
+        - "development/specific-tutorials/guide-to-editing-docs/index.md"
+        - "development/specific-tutorials/guide-to-editing-docs/*.md"
+      - "development/specific-tutorials/*.md"
     - Engine Tutorials:
       - "development/engine-development/*.md"
   - Server Hosting:
