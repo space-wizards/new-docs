@@ -51,7 +51,7 @@ This video is intended to be followed *along with the guide* and may become out 
 
 ![type:video](https://www.youtube.com/embed/EUGl_zNS6Uk)
 
-You may also always ask for help in the official [Wizard's Den discord](https://discord.spacestation14.io) or the [fork agnostic developer bus discord](https://discord.gg/X3YCdGHpgF)
+You may also always ask for help in the official [Wizard's Den discord](https://discord.gg/ss14) or the [fork agnostic developer bus discord](https://discord.gg/X3YCdGHpgF)
 
 ## Cloning
 
@@ -64,7 +64,7 @@ You may also always ask for help in the official [Wizard's Den discord](https://
 
 If you're **familiar with Git**, just fork and clone the repository, set up remotes, and then follow the submodule guide below.
 
-If you're **unfamiliar with Git**, or just don't know how to proceed, follow the [Git for the SS14 Developer](./git-for-the-ss14-developer.md) guide, which goes in depth on how to contribute to the game and how to set up your initial repository. It also touches on submodule setup, but that's included here as well because of its importance.
+If you're **unfamiliar with Git**, or just don't know how to proceed, follow the [Git for the SS14 Developer](./git-for-ss14.md) guide, which goes in depth on how to contribute to the game and how to set up your initial repository. It also touches on submodule setup, but that's included here as well because of its importance.
 
 ## Submodule Setup
 
@@ -123,7 +123,7 @@ If that doesn't work you can also try running `ln -s /usr/lib/libssl.so /usr/loc
 
 ## Configuring Build Options
 
-The SS14 client and server are independent projects, but both can launch with a single button somewhere in your IDE. This needs to be set up, however. Note: **It is recommended that you run `Content.Client` and `Content.Server` when developing from your IDE.** *Not* `Robust.Client` or `Robust.Server`. The reason is that running `Content.*` will make your IDE aware of dependencies correctly and ensure everything is rebuilt nicely. If you run `Robust.Client` directly you have to make sure the solution is fully built every time which is annoying and easy to forget. If you're unsure what Robust or Content are, check out [this page](../codebase-info/codebase-organization.md) on how the project is organized.
+The SS14 client and server are independent projects, but both can launch with a single button somewhere in your IDE. This needs to be set up, however. Note: **It is recommended that you run `Content.Client` and `Content.Server` when developing from your IDE.** *Not* `Robust.Client` or `Robust.Server`. The reason is that running `Content.*` will make your IDE aware of dependencies correctly and ensure everything is rebuilt nicely. If you run `Robust.Client` directly you have to make sure the solution is fully built every time which is annoying and easy to forget. If you're unsure what Robust or Content are, check out [this page](../contributor-info/codebase-organization.md) on how the project is organized.
 
 ### Visual Studio 2022
 

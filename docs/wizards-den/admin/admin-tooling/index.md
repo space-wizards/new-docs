@@ -4,7 +4,7 @@ The tools at a Game Admin's disposal take some time to get used to. The tools ca
 
 ## Admin Menu
 
-![adminmenu.png](../../assets/images/admin/adminmenu.png)
+![adminmenu.png](../../../assets/images/admin/adminmenu.png)
 
 The Admin Menu can be opened by pressing F7 or using the button bar at the top.
 
@@ -24,13 +24,11 @@ The *Player* tab lets you view all of the players in a round. You can also toggl
 
 The *Objects* tab lets you view all of the grids, maps, and stations in the current round, including their name and Entity IDs. You can also teleport to an object or delete it from the tab.
 
----
-
 ## Verbs
 
 ### Admin Verbs
 
-![verbs.png](../../assets/images/admin/verbs.png)
+![verbs.png](../../../assets/images/admin/verbs.png)
 
 There are multiple admin verbs available. These are all fairly self-explanatory. 
 
@@ -50,11 +48,9 @@ There are multiple admin verbs available. These are all fairly self-explanatory.
 
 - *Freeze* stops them from moving or interacting until they are unfrozen by an admin.
 
----
-
 ### Debug Verbs
 
-![debug.png](../../assets/images/admin/debug.png)
+![debug.png](../../../assets/images/admin/debug.png)
 
 
 The debug verbs are primarily for debugging, but are also very useful for normal admins.
@@ -75,19 +71,15 @@ The debug verbs are primarily for debugging, but are also very useful for normal
 
 - **Set Outfit:** Opens a panel with preset outfits you can set a player to wear. Some outfits may include extra items. This verb is useful for running events or respawning players.
 
----
-
 ### Smite Verbs
 
-![smite.png](../../assets/images/admin/smite.png)
+![smite.png](../../../assets/images/admin/smite.png)
 
 Use sparingly. These smites can range from minor inconveniences to severely affecting a player's round negatively.
 
----
-
 ## Admin Help
 
-![ahelp.png](../../assets/images/admin/ahelp.png)
+![ahelp.png](../../../assets/images/admin/ahelp.png)
 
 The **Admin Help** menu can be opened by pressing `F1`, by using the `Player Actions Panel` in the **Admin Menu**, or by using the `Message` admin verb.
 
@@ -110,11 +102,9 @@ Different icons may appear to the left of a player's username.
 - **Respawn:** Sends the targeted player to the lobby. Does not delete their character.
 - **Follow:** Makes you follow the targeted player.
 
----
-
 ## Admin Logs
 
-![logs.png](../../assets/images/admin/logs.png)
+![logs.png](../../../assets/images/admin/logs.png)
 
 The admin logs menu shows you all interactions that have occurred during the round, as well as which entities and players were involved. It can be opened in the *Admin* tab of the **Admin Menu**, or right-clicking on the entity, clicking 'Admin' then 'Entity Logs', which will instead show you logs that are related to the targeted entity.
 
@@ -128,11 +118,9 @@ You can view the actual log data on the far right menu, and search for logs. If 
 
 The *Pop out* button pops the log menu into a separate OS window. Useful for saving some space on your main monitor, but will sometimes break when running under steam's overlay.
 
----
-
 ## Admin Notes
 
-![notes.png](../../assets/images/admin/notes.png)
+![notes.png](../../../assets/images/admin/notes.png)
 
 Admin notes give admins a way to store information about a user when a ban would be too harsh a punishment, or for archival of observed behavior in some instances. Notes can be hidden from the player if necessary. Notes can be edited (and show their edit information), and can be deleted if the note is no longer relevant.
 
@@ -142,12 +130,10 @@ If you want the note to expire and automatically delete itself, you can uncheck 
 
 Notes can be accessed using the `Admin` verb category, at the bottom of the AHelp menu, or by typing "*adminnotes username*" in the console.
 
----
-
 ## View Variables
 **View variables** is a very, very useful tool that allows you to view all marked variables on every component that an entity has, as well as modify some. Useful for debugging, but also has great use for adminning as it allows you to add or remove arbitrary components, for example `OwOAccent`. Further explanation of how to use **View variables** (VV) is given below.
 
-![vv.png](../../assets/images/admin/vv.png)
+![vv.png](../../../assets/images/admin/vv.png)
 
 A couple of things to discuss about how SS14 works before the VV menu can be useful to you:
 
@@ -155,7 +141,7 @@ A couple of things to discuss about how SS14 works before the VV menu can be use
 
 *For example, editing the AttackRate setting in the 'MeleeWeapon' component to be an extremely fast rate can crash server.*
 
-*If you are unsure whether editing or removing a variable may cause issues, experiment in a [localhost server](https://docs.spacestation14.com/en/general-development/setup/server-hosting-tutorial.html)!*
+*If you are unsure whether editing or removing a variable may cause issues, experiment in a [localhost server](../../../server-hosting/index.md)!*
 
 The *'Transform'* and *'MetaData'* components cannot be removed via toolshed or view variables.
 
@@ -178,13 +164,9 @@ I recommend that you simply try and use the VV menu to get a feel for how it wor
 - `MindComponent` contains information like antag roles, jobs, objectives, etc.
 - An entity's name/description can be changed using `Server Variables`, or on the server-side `MetaDataComponent`.
 
----
-
 ## Game Console
 
-![console.png](../../assets/images/admin/console.png)
-
----
+![console.png](../../../assets/images/admin/console.png)
 
 The console can be opened using the tilde `~` key, unless rebound. Any player can open it, but I'm just mentioning it here in case you were unaware of that fact. Commands can be run by typing the command and then the arguments, like any shell. Important client logs will show up here as well, so it's useful for debugging.
 
@@ -192,78 +174,76 @@ Use the `list` command to list all available commands, and the `help <command na
 
 ### Useful Commands
 
-| Command                                 | Description                                                                                             | Syntax                                                                     |
-|-----------                            |-----------                                                                                            |-----------                                                                |
-| `aghost`                               | Turn yourself into an admin ghost, or back again.             |                                                                                   |
-| `deadmin`                           | Lets you play the game without getting admin notifications. Always use before playing in a round normally. Persists across rounds and servers until you use the '*readmin*' command.|   |
-| `readmin`                           | Returns all admin functions to the user after they `deadmin`. Not necessary to run upon joining.|   |
-| `help`                                   | Shows information about the specified command.                  | `help <keyword>`                                                   |
-| `list`                                  | Lists all commands in the game.                                               |                                                                                   |
-| `list <keyword>`              | Lists all commands with the specified keyword.                   | `list <keyword>`                                                     |
-| `quit`                                  | Closes the game.                                                                               |                                                                                      |
-| `adminwho`                          | List all admins online.                                                               |                                                                                   |
-| `togglehealthoverlay`   | Toggles a visual layer for the playerhealth.                       | `togglehealthoverlay <true/false>`               |
-| `scale`                                  | Make things bigger or smaller. Relative to current size (2 twice is the same as 4 once).| `scale <uid>`|
-| `adduplink`                       | Adds an uplink to a PDA and links it to the user.           | `adduplink <ckey> <pda uid>`                           |
-| `lsobjective`                      | Shows all objectives of the targeted player.                       | `lsobjective <ckey>`                                           |
-| `addobjective`                  | Adds an objective, requires the objective ID.                   | `addobjective <ckey> <objectiveID`               |
-| `rmobjective`                      | Removes an objective from the players mind.                       | `rmobjective <ckey> <number>`                       |
-| `fixgridatmos`                  | Resets all atmos on the grid to breathable and clean.   | `fixgridatmos <GRID_ID>` (use autofill)   |
-| `tpto`                                   | Teleport all targets to the first `<ckey/uid>` in the command.                                       | `tpto <ckey/uid> <ckey/uid> <ckey/uid>`          |
-| `tp`                                       | Teleports yourself to the coordinates on the specified map.                                           | `tp <X> <Y> <MAPID>`                                               |
-| `setmind`                           | Puts the player's soul into the ID (may require the entity to have a mind).               | `setmind <uid> <ckey>`                                           |
-| `customvote`                       | Creates a custom vote for all players, requires at least two choices. Always do this before running any important events. Quotes are not necessary unless you have spaces in the option itself.   | `customvote "What should I eat today?" Ravioli Fetuccine! "A bunch of ice cream!" "Spaghetti!" ...`   | 
-| `addhand`                           | Adds a hand to the entity; not all entities are supported, requires the "Hands" component in the entity.   | `addhand <uid>`       |
-| `addgamerule`                   | Adds the chosen game event to the game.                                                                                      | `addgamerule <gameruleName>`                               |
-| `endgamerule`                   | Removes the chosen gamerule from the game. Useful for repeating false events.   | `endgamerule <gameruleName>`                               |
-| `rename`                              | Correct way to rename a person (includes ID, PDA, and cloner entries).                   | `rename <ckey/uid> <"FIRSTNAME LASTNAME">`  |
-| `setadminooc`                   | Changes the color of your adminchat while being an admin.                                               | `setadminooc <HEX Code>`                                       |
-|`addcomp`                                | Adds a component to an entity.                                                                                                        | `addcomp <uid> <component name>`                        |
-|`banlist`                                | List all bans for a user.                                                                                                                    | `banlist <ckey>`                                                        |
-|`dock`                                        | Tries to dock two docking airlocks together.                                                                            | `dock <airlock uid 1> <airlock uid 2>`            |
-|`forcemap`                                | Forces the next map to the given map.                                                                                            | `forcemap <map prototype id>`                                |
-|`forcepreset`                        | Forces the next game preset to the given preset.                                                                    | `forcepreset <preset prototype id>`                    |
-|`loadgamemap`                        | Loads a new game map into the given coordinates on the given map ID. Useful for impromptu nukies.|`loadgamemap <map prototype id> <mapid> <x> <y>`|
-|`vv`                                            | Open the view variables menu on an entity. Useful for VV-ing grids.                                | `vv <uid>`                                                                    |
-
----
+| Command | Description | Syntax |  |
+|---|---|---|---|
+| `aghost` | Turn yourself into an admin ghost, or back again. |  |  |
+| `deadmin` | Lets you play the game without getting admin notifications. Always use before playing in a round normally. Persists across rounds and servers until you use the '*readmin*' command. |  |  |
+| `readmin` | Returns all admin functions to the user after they `deadmin`. Not necessary to run upon joining. |  |  |
+| `help` | Shows information about the specified command. | `help ` |  |
+| `list` | Lists all commands in the game. |  |  |
+| `list ` | Lists all commands with the specified keyword. | `list ` |  |
+| `quit` | Closes the game. |  |  |
+| `adminwho` | List all admins online. |  |  |
+| `togglehealthoverlay` | Toggles a visual layer for the playerhealth. | `togglehealthoverlay ` |  |
+| `scale` | Make things bigger or smaller. Relative to current size (2 twice is the same as 4 once). | `scale ` |  |
+| `adduplink` | Adds an uplink to a PDA and links it to the user. | `adduplink  ` |  |
+| `lsobjective` | Shows all objectives of the targeted player. | `lsobjective ` |  |
+| `addobjective` | Adds an objective, requires the objective ID. | `addobjective   |  |
+| `rmobjective` | Removes an objective from the players mind. | `rmobjective  ` |  |
+| `fixgridatmos` | Resets all atmos on the grid to breathable and clean. | `fixgridatmos ` (use autofill) |  |
+| `tpto` | Teleport all targets to the first `` in the command. | `tpto   ` |  |
+| `tp` | Teleports yourself to the coordinates on the specified map. | `tp   ` |  |
+| `setmind` | Puts the player's soul into the ID (may require the entity to have a mind). | `setmind  ` |  |
+| `customvote` | Creates a custom vote for all players, requires at least two choices. Always do this before running any important events. Quotes are not necessary unless you have spaces in the option itself. | `customvote "What should I eat today?" Ravioli Fetuccine! "A bunch of ice cream!" "Spaghetti!" ...` |  |
+| `addhand` | Adds a hand to the entity; not all entities are supported, requires the "Hands" component in the entity. | `addhand ` |  |
+| `addgamerule` | Adds the chosen game event to the game. | `addgamerule ` |  |
+| `endgamerule` | Removes the chosen gamerule from the game. Useful for repeating false events. | `endgamerule ` |  |
+| `rename` | Correct way to rename a person (includes ID, PDA, and cloner entries). | `rename  <"FIRSTNAME LASTNAME">` |  |
+| `setadminooc` | Changes the color of your adminchat while being an admin. | `setadminooc ` |  |
+| `addcomp` | Adds a component to an entity. | `addcomp  ` |  |
+| `banlist` | List all bans for a user. | `banlist ` |  |
+| `dock` | Tries to dock two docking airlocks together. | `dock  ` |  |
+| `forcemap` | Forces the next map to the given map. | `forcemap ` |  |
+| `forcepreset` | Forces the next game preset to the given preset. | `forcepreset ` |  |
+| `loadgamemap` | Loads a new game map into the given coordinates on the given map ID. Useful for impromptu nukies. | `loadgamemap    ` |  |
+| `vv` | Open the view variables menu on an entity. Useful for VV-ing grids. | `vv ` |  |
 
 ## SS14.Admin
 
-![ss14admin.png](../../assets/images/admin/ss14admin.png)
+![ss14admin.png](../../../assets/images/admin/ss14admin.png)
 
 If you're an official Space Wizards :tm: Admin, you can access the online admin panel at https://ss14-admin.spacestation14.com/. Log in using your SS14 account. Third-party servers can also set up this panel for themselves using the repository, so that's why this information is here and not secret.
 
 The *Bans* tab at the top is the most useful. This shows all current bans. You can search by active bans or total bans for any player. **This menu shows PII (personally identifying info) such as HWID and IP, so do not ever reveal this information to others.**
 
 You can see the ban time, reason, and when it expires. You can also check *ban hits*, or whether someone attempted to join and was denied because of a ban, as well as what username/IP/HWID they tried to join with. Useful for detecting ban evaders. You can also unban users on this panel.
-![ss14adminbans.png](../../assets/images/admin/ss14adminbans.png)
+![ss14adminbans.png](../../../assets/images/admin/ss14adminbans.png)
 
 The *Role Bans* tab shows all current role bans. You can search by name, ID, HWID, role, IP, or the banning admin. **This menu shows PII (personally identifying info) such as HWID and IP, so do not ever reveal this information to others.**
-![ss14adminrolebans.png](../../assets/images/admin/ss14adminrolebans.png)
+![ss14adminrolebans.png](../../../assets/images/admin/ss14adminrolebans.png)
 
 The *Players* tab lets you search by username, IP, HWID, etc, for any user. **Contains lots of PII, so be careful when sharing this information.**
-![ss14adminplayers.png](../../assets/images/admin/ss14adminplayers.png)
+![ss14adminplayers.png](../../../assets/images/admin/ss14adminplayers.png)
 
 You can click on *Player Info* to the far right of the player's name to view their PII, play time, characters, notes, bans, and rolebans.
-![ss14adminplayerinfo1.png](../../assets/images/admin/ss14adminplayerinfo1.png)
-![ss14adminplayerinfo2.png](../../assets/images/admin/ss14adminplayerinfo2.png)
-![ss14adminplayerinfo3.png](../../assets/images/admin/ss14adminplayerinfo3.png)
+![ss14adminplayerinfo1.png](../../../assets/images/admin/ss14adminplayerinfo1.png)
+![ss14adminplayerinfo2.png](../../../assets/images/admin/ss14adminplayerinfo2.png)
+![ss14adminplayerinfo3.png](../../../assets/images/admin/ss14adminplayerinfo3.png)
 
 The *Connections* tab shows you the most recent connections to the servers as well as information for each connection.
-![ss14adminconnections.png](../../assets/images/admin/ss14adminconnections.png)
+![ss14adminconnections.png](../../../assets/images/admin/ss14adminconnections.png)
 
 The *Logs* tab shows you actions that have occurred. You can search by a date range, text, server, round, player, type, and severity.
 
 The 'logs' time is almost indentical to the game logs, except you can search logs *per day* instead of only by round number. 
 
-![ss14adminlogs.png](../../assets/images/admin/ss14adminlogs.png)
+![ss14adminlogs.png](../../../assets/images/admin/ss14adminlogs.png)
 
 The *Characters* tab shows you all characters a player has currently saved on the server.
-![ss14admincharacters.png](../../assets/images/admin/ss14admincharacters.png)
+![ss14admincharacters.png](../../../assets/images/admin/ss14admincharacters.png)
 
 The *Whitelist* tab shows you all current whitelisted players.
-![ss14adminwhitelist.png](../../assets/images/admin/ss14adminwhitelist.png)
+![ss14adminwhitelist.png](../../../assets/images/admin/ss14adminwhitelist.png)
 
 ## Admin Ghost
 You can turn yourself into an aghost using the **Admin Menu** or by using the `aghost` command.

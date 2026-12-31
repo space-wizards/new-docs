@@ -4,7 +4,7 @@ This page documents certain decisions and thought processes made in Atmospherics
 When designing mechanics for Atmospherics, you should see if anything here matches up or goes against with what you're proposing.
 
 Most of what is said here is derived from an Atmospherics Core Design Pillar.
-You should read the [Atmospherics design document](../atmos.md) before continuing.
+You should read the [Atmospherics design document](./index.md) before continuing.
 
 ### Realism-focused Gameplay
 When designing for Atmospherics, mechanics should not replicate realism 1:1 as the main reasoning for that mechanics existence.

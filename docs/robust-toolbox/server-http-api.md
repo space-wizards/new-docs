@@ -2,7 +2,7 @@
 
 The server has an embedded HTTP API for fetching status and sending commands remotely. This describes that API.
 
-By default, this HTTP API listens on the same port number as the game UDP port, but this can be changed with the relevant `status.*` [CVars](../../old-docs/en/general-development/tips/config-file-reference.md). 
+By default, this HTTP API listens on the same port number as the game UDP port, but this can be changed with the relevant `status.*` [CVars](../development/specific-tutorials/config-file-reference.md). 
 
 !!! warning
     This article uses comments in JSON to make stuff easier to describe. This is not standard JSON and just for example here. Don't put comments in JSON for real data.
@@ -61,13 +61,13 @@ More detailed JSON server information that is mostly necessary when connecting t
 }
 ```
 
-For details about build information, see [Advanced Server Build Configuration](../../old-docs/en/general-development/setup/server-hosting-tutorial.md#server-build-configuration).
+For details about build information, see [Advanced Server Build Configuration](../server-hosting/index.md#server-build-configuration).
 
 Content can also edit this at will.
 
 ## Watchdog API
 
-Requires authorization by specifying the `WatchdogToken` HTTP header to match the `watchdog.token` CVar (automatically set when using the [watchdog](../../old-docs/en/server-hosting/setting-up-ss14-watchdog.md)).
+Requires authorization by specifying the `WatchdogToken` HTTP header to match the `watchdog.token` CVar (automatically set when using the [watchdog](../server-hosting/setting-up-ss14-watchdog.md)).
 
 ### `POST /shutdown`
 

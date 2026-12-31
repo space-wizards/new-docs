@@ -116,7 +116,7 @@ Some labels **should not** be used/removed by non-Maintainer Triagers, as they a
 | All Size tags                       | Applied automatically.*                                                                                                                             |
 | S: Approved                         | Only Maintainers can approve items. Applied automatically.                                                                                          |
 | S: Awaiting Changes                 | Applied automatically.                                                                                                                              |
-| S: Conceptual Approval              | Can only be applied by a maintainer on PRs, following Review Procedure. Exception for [Issues](#feature--balance-requests).                         |
+| S: Conceptual Approval              | Can only be applied by a maintainer on PRs, following Review Procedure. Exception for [Issues](#feature-balance-requests).                         |
 | S: Undergoing Maintainer Discussion | Maintainer Discussions are at the maintainers' discretion.                                                                                              |
 | S: Art Approval                     | Can only be applied by an Art Lead following their approval. If the Art Lead has forgotten to apply it, Triagers may apply this label.              |
 | S: Concern                          | Only applied by a maintainer with concern about a particular PR.                                                                                    |

@@ -518,7 +518,7 @@ To reduce the networking load on the server it will only network any entities wi
 
 If you want to see this in action you can fly around as an aghost while having the view zoomed out.
 
-![prediction-guide-pvs.gif](../assets/images/ss14-by-example/prediction-guide-pvs.gif)
+![prediction-guide-pvs.gif](../../assets/images/ss14-by-example/prediction-guide-pvs.gif)
 
 Since the server holds the authoritative game state, it always has full knowledge about all entities, but the client will be restricted on what information it has available, which has implications for prediction. The client won't be able to predict anything happening outside of PVS range, and some code like atmos or power cannot be predicted as a result.
 
@@ -549,7 +549,7 @@ If you use `RobustRandom` in shared code the server and client will roll differe
 
 Here is an example of a mispredict happening when gibbing someone, so that you know what to look out for. Note the organs jumping around wildly due to each prediction tick moving them to another random location.
 
-![prediction-guide-mispredict.gif](../assets/images/ss14-by-example/prediction-guide-mispredict.gif)
+![prediction-guide-mispredict.gif](../../assets/images/ss14-by-example/prediction-guide-mispredict.gif)
 
 In the future Robust Toolbox will have methods for predicted randomness, but at the time of writing the [PR for RandomPredicted](https://github.com/space-wizards/RobustToolbox/pull/5849) has not been merged yet.
 As a workaround you can use a new `System.Random` instance and set the seed to something the server and client agree on, for example a combination of an entity's `NetEntity` id and the current game tick (if you would only use the game tick here then all randomness within the same game tick would yield the same result, so we need both). There is a helper method in `SharedRandomExtensions` that you can use for this.

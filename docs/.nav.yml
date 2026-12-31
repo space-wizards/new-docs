@@ -44,9 +44,6 @@ nav:
         - "development/ss14-by-example/ui-and-you/*.md"
       - "development/ss14-by-example/*.md"
     - Specific Tutorials:
-      - Guide To Editing Docs:
-        - "development/specific-tutorials/guide-to-editing-docs/index.md"
-        - "development/specific-tutorials/guide-to-editing-docs/*.md"
       - "development/specific-tutorials/*.md"
     - Engine Tutorials:
       - "development/engine-development/*.md"

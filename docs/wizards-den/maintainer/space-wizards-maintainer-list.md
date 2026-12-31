@@ -44,7 +44,7 @@ This document shows all current Maintainers on the project. Along with their Git
 
 ## List of Workgroups
 
-Workgroups as defined in the [Maintainer Workgroup Policy](./maintainer/maintainer-workgroup-policy.md) are listed below.
+Workgroups as defined in the [Maintainer Workgroup Policy](./maintainer-workgroup-policy.md) are listed below.
 (Note, workgroups need a review pass in the future)
 
 **Engineering/Atmospherics**
@@ -67,4 +67,4 @@ Workgroups as defined in the [Maintainer Workgroup Policy](./maintainer/maintain
 
 The current codeowners can be seen in the github [code owners file](https://github.com/space-wizards/space-station-14/blob/master/.github/CODEOWNERS). 
 
-For the policy, see [here](maintainer/codeowners-policy.md).
+For the policy, see [here](./codeowners-policy.md).

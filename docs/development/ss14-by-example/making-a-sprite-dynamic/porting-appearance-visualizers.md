@@ -1,6 +1,6 @@
 # Porting Appearance Visualizers
 
-As explained in the [sprite docs](../making-a-sprite-dynamic.md) Visualizer Systems are how client-side sprites are modified using appearance data from the server. 
+As explained in the [sprite docs](./index.md) Visualizer Systems are how client-side sprites are modified using appearance data from the server. 
 
 The old method is by using a class inheriting from `AppearanceVisualizer` which is specified on the `AppearanceComponent`. New way is by just using a component for the data used to tweak the visualizer and a system for the actual logic instead of just one class. Benefits are that they can use anything that ECS Systems can (including event subscriptions importantly!)
 

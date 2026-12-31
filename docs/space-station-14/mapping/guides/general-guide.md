@@ -35,7 +35,7 @@ To test the map:
 
 # Setup
 ## With Development Environment
-A [development environment](../../../general-development/setup/setting-up-a-development-environment.md) and [Git installation](../../../general-development/setup/git-for-the-ss14-developer.md) are strongly recommended, so that you can keep your local mapping server up to date and submit [pull requests](../../../general-development/codebase-info/pull-request-guidelines.md).
+A [development environment](../../../development/tutorial/setup-dev-env.md) and [Git installation](../../../development/tutorial/git-for-ss14.md) are strongly recommended, so that you can keep your local mapping server up to date and submit [pull requests](../../../wizards-den/maintainer/codebase-info/pull-request-guidelines.md).
 
 ### Tools Build
 If you are using a development enviroment instead of just hosting a local server, make sure to use Tools instead of Debug/DebugOpt mode. This is because Debug adds artificial lag (making mapping unpleasant) and crashes more (having more assertions enabled).
@@ -53,7 +53,7 @@ If you are using an IDE, there will be some other way of setting the configurati
 ![mapping-release-dropdown.png](../../../assets/images/mapping/mapping-release-dropdown.png)
 
 ## Without Development Environment
-If you choose not to do this, you will need to download a [recent server build](https://central.spacestation14.io/builds/wizards/builds.html).
+If you choose not to do this, you will need to download a [recent server build](https://wizards.cdn.spacestation14.com/fork/wizards-testing).
 
 # Workflow
 

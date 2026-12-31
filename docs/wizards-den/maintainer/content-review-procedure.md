@@ -16,13 +16,13 @@ Any portion of this procedure may be waived and/or modified with written permiss
 ## Reviewing Content Pull Requests
 
 ### Reviewing the PR
-All pull requests must adhere to the [code conventions](../../general-development/codebase-info/conventions.md).
+All pull requests must adhere to the [code conventions](../../wizards-den/maintainer/codebase-info/conventions.md).
 
 All parts of the Pull Request Template must be filled out by the author.
 
 If the author has obviously not read the conventions or PR guidelines, or the pull request template has not been filled out to a satisfactory level, close the PR.
 
-All PRs must be triaged according to the [triage procedure](triage-procedure.md) guidelines.
+All PRs must be triaged according to the [triage procedure](./triage-procedure.md) guidelines.
 You should triage the pull request when reviewing it for the first time.
 
 When leaving comments or requesting changes:
@@ -90,10 +90,10 @@ There are some exceptions to the one-approval or two-approval system. They are l
 2. **Sprite changes must be approved by an Art Lead, and only require one approval if the PR contains only sprite changes.**
    1. Art Lead approval is not required in the case of a sprite being minorly fixed up (for example, translation/rotation, removing stray pixels, etc.).
    2. Art Leads cannot self-approve sprite changes.
-3. **Changes targeting a [Maintainer Workgroups](maintainer-workgroup-policy.md)'s game area must be approved by a member from the workgroup.**
+3. **Changes targeting a [Maintainer Workgroups](./maintainer-workgroup-policy.md)'s game area must be approved by a member from the workgroup.**
    1. Workgroup members can self-approve changes targeting their own workgroup.
 4. **Rule or server configuration changes require the approval, either written or on GitHub, of the Head Game Admin or infrastructure team.**
-5. **Changes targeting a [codeowner](codeowners-policy.md)'s scope can be approved and processed by a single codeowner.**
+5. **Changes targeting a [codeowner](./codeowners-policy.md)'s scope can be approved and processed by a single codeowner.**
    1. The changes must have tests that fully cover the changes that the pull request makes.
    2. If the changes are targeting performance improvements, the improvements in question must be demonstrated by a benchmark.
    3. Codeowners can self-approve their own changes targeting the codeowner's scope; the above requirements must be met before merging.
@@ -108,7 +108,7 @@ Pull requests can be closed in two ways:
 
 #### Other Reasons for Closing
 - As previously mentioned, the pull request body is not filled out to an acceptable level given the changes.
-- The author has obviously not read the [code conventions](../../general-development/codebase-info/conventions.md).
+- The author has obviously not read the [code conventions](./codebase-info/conventions.md).
 - The PR's effects are inconsequential in the bigger picture for the amount of effort. Examples include:
   - Description changes that only make it "sound cooler" or "seem clearer" when in reality the name makes no difference.
   - Microbalancing, like small, finite adjustments of armor values, TC cost, etc. These changes should be rarely entertained.
@@ -131,7 +131,7 @@ This will auto-create a topic on Discourse for the pull request calling maintain
 
 Once a conclusion is reached or regular discussion ceases, one of the following must occur:
 - If a definitive decision was reached (Approve/Close), then it should be acted upon by the maintainer who opened the vote (however it can be handled by any maintainer).
-  - If a decision overrules an action made by a [Maintainer Workgroup](maintainer-workgroup-policy.md), the vote must be a supermajority (66%) to pass.
+  - If a decision overrules an action made by a [Maintainer Workgroup](./maintainer-workgroup-policy.md), the vote must be a supermajority (66%) to pass.
 - If a compromise within the scope of the PR is reached, then the PR should be approved once the compromise is implemented.
   Inability/refusal to implement the compromise should result in the closure of the PR.
 - If no definitive decision was reached, then the PR should be closed.

@@ -9,7 +9,7 @@ The Atmospherics simulation aims to simulate these challenges and the quasi-real
 ## Design Pillars
 
 !!! info
-    Elaborations and examples for these design principles are available in the [atmospherics design choices document](atmos/atmos-design-choices.md).
+    Elaborations and examples for these design principles are available in the [atmospherics design choices document](./atmos-design-choices.md).
 
 ### Emergence (Parts of a Whole)
 Atmospherics and its mechanics, tooling, and devices should perform small unit operations, or single tasks, with multiple devices coming together to form a larger system. Just like how all logic gates (and computers in general) are built off of the universal logic gates `NAND` and `NOR`, atmospheric systems are built via the combination of smaller devices.
@@ -24,7 +24,7 @@ Players can also share their solutions with others, creating a community of play
 
 For example, a complex air recirculation system may consist of simple radiators, scrubbers, air vents, passive vents, sensors, and air alarms, all working together to create a system that can heat/cool the air in an entire station.
 
-### [Intuitive and Inter-Connected Simulation](../core-design.md) (Quasi-Realistic Simulation)
+### [Intuitive and Inter-Connected Simulation](../../core-design/index.md) (Quasi-Realistic Simulation)
 All Atmospherics mechanics should be intuitive and easy to understand, with a focus on creating a quasi-realistic simulation of real-world atmospheric systems. Devices and mechanics should do what you expect them to do at face-value, coming from real-life experiences. The player should not need to care, or even be aware, about the underlying mechanics, code, or abstractions that Atmospherics performs or runs on. As such, devices should follow the basic principles of physics and chemistry, where:
 
 1. Energy and matter should be neither created nor destroyed.

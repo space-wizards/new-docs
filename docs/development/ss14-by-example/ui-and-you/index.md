@@ -11,7 +11,7 @@ Or how I learned to stop worrying and love Sheetlets.
 
 Before learning how it should be done in SS14, it's important to understand how
 the engine handles UI. You should reference the
-[user interface documentation](../robust-toolbox/user-interface.md) first.
+[user interface documentation](../../../robust-toolbox/user-interface/index.md) first.
 
 Read that? Great.
 

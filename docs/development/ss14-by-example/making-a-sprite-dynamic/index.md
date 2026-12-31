@@ -103,11 +103,11 @@ Sprites can just be one `state` (image), sure, but that's boring. A lot of sprit
 
 Doors have a couple different overlays: 
 
-![door-overlays.png](../../assets/images/ss14-by-example/door-overlays.png)
+![door-overlays.png](../../../assets/images/ss14-by-example/door-overlays.png)
 
 If you didn't use layering, you would need a sprite for a door with nothing on it, a sprite with an unbolted door, a sprite with a bolted door, a sprite with a bolted door that's welded... All separate. Obviously, that's stupid as hell, so we just represent each overlay with a different image.
 
-![door-layers.png](../../assets/images/ss14-by-example/door-layers.png)
+![door-layers.png](../../../assets/images/ss14-by-example/door-layers.png)
 
 (note: oversimplified; this is not every sprite in this rsi)
 

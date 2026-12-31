@@ -90,7 +90,7 @@ They are bound by a special lawset:
 - You must create more xenoborgs
 - Get your xenoborgs to deliver you materials and sentient brains to create more xenoborgs.
 
-They are also able to produce upgrade modules for specific types of xenoborgs. see [Xenoborg modules](#Xenoborg-modules)
+They are also able to produce upgrade modules for specific types of xenoborgs. see [Xenoborg modules](#xenoborg-modules)
 
 They see with cameras and act like some sort of AI of the mothership. (vision still gonna be fixed)
 

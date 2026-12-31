@@ -4,7 +4,7 @@
 
 To connect to a server, we need to have all the content files the server specifies. These are all the textures, prototypes, code assemblies, and anything else that need to be loaded by the engine. 
 
-The server provides us with the following info about the build it needs. This info is given via [`/info` on the HTTP status API](../../robust-toolbox/server-http-api.md). The info currently provided by servers is as follows.
+The server provides us with the following info about the build it needs. This info is given via [`/info` on the HTTP status API](../../server-http-api.md). The info currently provided by servers is as follows.
 
 * Fork ID & Version: Used purely as heuristics to determine which old versions to evict first from the launcher's content DB. Not used for anything security critical (always verified with cryptographic hashes of actual game content). Fork ID is basically the "codebase name" and fork version is the version identifier.
 * Engine version: engine version to use when launching this and resolving engine modules.
@@ -28,7 +28,7 @@ Each "version" of content that the launcher has downloaded and is currently keep
 
 By indexing actual resource blobs by BLAKE2b hash and only storing paths per-manifest, we can deduplicate resource blobs both within a single version and between many different versions and even forks. Yay space savings!
 
-We also track which robust version and modules (incl their exact version) are necessary for each version, in the `ContentEngineDependency` table. This is slightly awkward for the launcher because the actual content version (primarily identified by some sort of hash) is actually unrelated from the engine version to use: after all, the engine version is specified by the server via the status API. It is *not* contained in the content download (but the list of [modules](../../robust-toolbox/robust-modules.md) to use *is*, since it's stored in [the content manifest](../../robust-toolbox/content-manifests.md)). The solution here is that we make the launcher duplicate the version and manifest if the same content version is attempted to be used with a different engine version. We also have to re-resolve module versions when we do this. 
+We also track which robust version and modules (incl their exact version) are necessary for each version, in the `ContentEngineDependency` table. This is slightly awkward for the launcher because the actual content version (primarily identified by some sort of hash) is actually unrelated from the engine version to use: after all, the engine version is specified by the server via the status API. It is *not* contained in the content download (but the list of [modules](../../robust-modules.md) to use *is*, since it's stored in [the content manifest](../../content-manifests.md)). The solution here is that we make the launcher duplicate the version and manifest if the same content version is attempted to be used with a different engine version. We also have to re-resolve module versions when we do this. 
 
 ## Manifest downloads
 

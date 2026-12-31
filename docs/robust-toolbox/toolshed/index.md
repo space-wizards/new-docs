@@ -129,7 +129,7 @@ Note that here the type of the piped input argument for the count command is `IE
 
 This section briefly describes some simple commands that are commonly used to help construct more complex command runs. These may be used throughout the docs when providing examples for how to use other commands.
 
-For a description of some other commonly useful commands, see the [commands section](toolshed/commands.md). For some examples of how to string toolshead commands together see [toolshead examples](toolshed/toolshed-examples.md)
+For a description of some other commonly useful commands, see the [commands section](./commands.md). For some examples of how to string toolshead commands together see [toolshead examples](./toolshed-examples.md)
 
 ### Constants
 

@@ -12,7 +12,7 @@ If you have some experience (read: understand things like "classes" and "control
 
 You may have come here simply wanting to add items. It's possible to do that without learning how to program, though you'll be limited in what kind of functionality you can give them. You'll still probably need to learn Git (read on!)
 
-If you want to do anything more complicated, I recommend you read the rest of [**Getting Started**](./setting-up-a-development-environment.md), and then start reading **SS14 By Example**, which goes through many common activities and how to do them.
+If you want to do anything more complicated, I recommend you read the rest of [**Getting Started**](./setup-dev-env.md), and then start reading **SS14 By Example**, which goes through many common activities and how to do them.
 
 ## Tutorials
 
@@ -37,7 +37,7 @@ Reference sheet presented through a massive C# file. Again, this is more useful 
 ### Git
 Git is "version control software", aka the reason a bunch of people can contribute to one project without it devolving into chaos. Git's probably going to seem like opaque bigbrain nonsense for a bit, but then it clicks and then you, too, get to try to convince people "it's actually really simple, see, imagine you have a tree--"
 
-**[Git for the SS14 Developer](./git-for-the-ss14-developer.md)**
+**[Git for the SS14 Developer](./git-for-ss14.md)**
 Good on its own and has a lot of resources for learning Git further. Explains the what, the why, its role in SS14, etc.
 
 **[Learn Git Branching](https://learngitbranching.js.org/)**

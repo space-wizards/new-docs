@@ -69,7 +69,7 @@ Here, composition is pushed across nodes using definitions associated to the typ
 
 DataDefinitions are Structs or Classes with Field/Properties annotated to be DataFields. These DataFields are written and read to and from yaml, but are also used for copy, validation & composition operations. Going forward, i will simply refer to structs & classes as a "type".
 
-Data definitions must have a parameterless constructor in order to be valid. (With the exception of [DataRecords](#dataRecords))
+Data definitions must have a parameterless constructor in order to be valid. (With the exception of [DataRecords](#datarecords))
 
 ### Declaring a DataDefinition
 
@@ -254,4 +254,4 @@ https://github.com/space-wizards/RobustToolbox/blob/025fa958549b4d63e4888a810f78
 
 ## Hamster
 
-![hamletheldatgunpoint.png](../../old-docs/en/assets/images/hamletheldatgunpoint.png)
+![hamletheldatgunpoint.png](../assets/images/hamletheldatgunpoint.png)

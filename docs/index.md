@@ -18,23 +18,23 @@ title: Home
 
 This wiki is written in [Markdown](https://docs.requarks.io/en/editors/markdown) using Zensical. You can view our README.md for the docs site [here](https://github.com/space-wizards/docs/blob/master/README.md), which has useful information.
 
-If you would like to make contributions to this documentation site, it's hosted fully open source on GitHub and you can make a webedit PR to any page using the button in the top right. Check out our [Guide to Editing Docs](en/meta/guide-to-editing-docs.md) page for more information.
+If you would like to make contributions to this documentation site, it's hosted fully open source on GitHub and you can make a webedit PR to any page using the button in the top right. Check out our [Guide to Editing Docs](meta/editing-docs.md) page for more information.
 
 
 ## Getting Started
 
 - [:question: How do I code?](development/tutorial/how-to-code.md)
 - [:package: Setting up the Dev Environment](development/tutorial/setup-dev-env.md)
-- [:page_with_curl: Core Game Design](en/space-station-14/core-design.md)
-- [:world_map: Mapping](en/space-station-14/mapping.md)
-- [:chart_with_upwards_trend: Git for the SS14 Developer](en/general-development/setup/git-for-the-ss14-developer.md)
+- [:page_with_curl: Core Game Design](space-station-14/core-design/index.md)
+- [:world_map: Mapping](space-station-14/mapping/index.md)
+- [:chart_with_upwards_trend: Git for the SS14 Developer](development/tutorial/git-for-ss14.md)
 
 
 ### What should I work on?
 
 * Talk to the developers in Discord.
 * Check [the list of issues](https://github.com/space-wizards/space-station-14/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc) for anything you can work on.
-* Reading through [Acronyms & Common Nomenclature](en/general-development/codebase-info/acronyms-and-nomenclature.md) as well as the other articles on this wiki in `Tips` or `Setup` will likely help you understand what is happening.
+* Reading through [Acronyms & Common Nomenclature](development/contributor-info/acronyms-and-nomenclature.md) as well as the other articles on this wiki in `Tips` or `Setup` will likely help you understand what is happening.
 
 ### What repositories are part of Space Station 14?
 
