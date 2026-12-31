@@ -4,11 +4,20 @@ nav:
   - Home: index.md
   - Space Station 14:
     - "space-station-14/index.md"
-    - glob: "space-station-14/*"
-      ignore: "space-station-14/proposals"
-    - Legacy Design Proposals:
-      - "space-station-14/proposals/index.md"
-      - "space-station-14/proposals/*"
+    - Core Tech References:
+      - "space-station-14/core-tech/*"
+    - Design References:
+      - "space-station-14/design-documents/index.md"
+      - "space-station-14/design-documents/core-design"
+      - glob: "space-station-14/design-documents/*"
+        ignore: "space-station-14/design-documents/legacy-proposals"
+      - Legacy Design Proposals:
+        - "space-station-14/design-documents/legacy-proposals/index.md"
+        - "space-station-14/design-documents/legacy-proposals/*"
+    - Art Guidelines:
+      - "space-station-14/art/*.md"
+    - Admin Tooling:
+      - "space-station-14/admin-tools/*.md"
   - Robust Toolbox:
     - "robust-toolbox/index.md"
     - "robust-toolbox/*.md"

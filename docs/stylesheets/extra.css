@@ -41,6 +41,10 @@
     }
 }
 
+.md-nav--primary .md-nav__link {
+    text-transform: capitalize;
+}
+
 /* Trick to keep the "Space Station 14 documentation" header from changing upon scrolling */
 .md-header__title .md-header__topic:first-child {
     transform: none;

@@ -25,8 +25,8 @@ If you would like to make contributions to this documentation site, it's hosted 
 
 - [:question: How do I code?](development/tutorial/how-to-code.md)
 - [:package: Setting up the Dev Environment](development/tutorial/setup-dev-env.md)
-- [:page_with_curl: Core Game Design](space-station-14/core-design/index.md)
-- [:world_map: Mapping](space-station-14/mapping/index.md)
+- [:page_with_curl: Core Game Design](space-station-14/design-documents/core-design/index.md)
+- [:world_map: Mapping](space-station-14/design-documents/mapping/index.md)
 - [:chart_with_upwards_trend: Git for the SS14 Developer](development/tutorial/git-for-ss14.md)
 
 
