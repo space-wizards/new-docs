@@ -1,10 +1,63 @@
+[data-md-color-scheme="default"] {
+    --md-default-bg-color: #fbfbff;
+    --md-footer-bg-color: #fbfbff;
+    --md-code-bg-color: #F5F5F5;
+
+    .md-nav__item--section > label.md-nav__link {
+        color: rgb(0 0 0 / 0.6); /* Grey out unclickable navbar category pages */
+    }
+}
+
 [data-md-color-scheme="slate"] {
-    --md-default-bg-color: #1B1D21;
-    --md-footer-bg-color: #1B1D21;
+    --md-default-bg-color: #161922;
+    --md-default-bg-color--light: #282D3F;
+    --md-default-fg-color--lightest: #394057;
+    --md-footer-bg-color: #161922;
     --md-code-bg-color: #0e1017;
+    --md-default-fg-color: #BCBDD0;
+    --md-default-fg-color--light: #BCBDD0;
+    --md-typeset-color: #BCBDD0;
+    --md-code-fg-color: #dedfea;
+
+    /* Search window */
+    --color-background: 22 25 34;
+    --color-background-subtle: 22 25 34;
+    
+    .md-header__title {
+        color: #BCBDD0;
+    }
+
+    .md-tabs__link {
+        opacity: 1;
+        transition: color .25s
+    }
+
+    .md-tabs__link:hover {
+        color: var(--md-accent-fg-color);
+    }
+
+    .md-nav__item--section > label.md-nav__link {
+        color: #606488; /* Grey out unclickable navbar category pages */
+    }
+}
+
+/* Trick to keep the "Space Station 14 documentation" header from changing upon scrolling */
+.md-header__title .md-header__topic:first-child {
+    transform: none;
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.md-header__topic + .md-header__topic {
+    display: none;
+}
+/* End of trick */
+
+.md-nav--primary .md-nav__list .md-nav__list {
+    margin-left: 5px !important; /* Small indent for the left navbar second-order items */
 }
 
 .md-typeset img {
-  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.479);
-  border-radius: 3px; /* Optional: softens the corners */
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.479);
+    border-radius: 3px; /* Optional: softens the corners */
 }
