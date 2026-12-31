@@ -37,7 +37,7 @@ For example, the way a body is visualized is almost enitrely done through organs
     Below we can see a body constructed of multiple organs with multiple markings<br>
     Each marking is attached to an organ rather than being attached to the body itself.
 
-![visualized body](../../assets/images/medical/peak-performance.png)
+![visualized body](../../../assets/images/medical/peak-performance.png)
 
 Any organ which contributes to the body's sprite will have a VisualOrganComponent which provides data for that organ's sprite and visuals. Organs can also store markings which are handled by the VisualOrganMarkingsComponent which are self contained as well, handling sprites, layers and when to hide the markings in response to inventory items being equipped. 
 

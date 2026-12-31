@@ -35,7 +35,7 @@ To test the map:
 
 # Setup
 ## With Development Environment
-A [development environment](../../../development/tutorial/setup-dev-env.md) and [Git installation](../../../development/tutorial/git-for-ss14.md) are strongly recommended, so that you can keep your local mapping server up to date and submit [pull requests](../../../wizards-den/maintainer/codebase-info/pull-request-guidelines.md).
+A [development environment](../../../../development/tutorial/setup-dev-env.md) and [Git installation](../../../../development/tutorial/git-for-ss14.md) are strongly recommended, so that you can keep your local mapping server up to date and submit [pull requests](../../../../wizards-den/maintainer/codebase-info/pull-request-guidelines.md).
 
 ### Tools Build
 If you are using a development enviroment instead of just hosting a local server, make sure to use Tools instead of Debug/DebugOpt mode. This is because Debug adds artificial lag (making mapping unpleasant) and crashes more (having more assertions enabled).
@@ -50,7 +50,7 @@ dotnet run --project Content.Client --configuration Tools
 ```
 
 If you are using an IDE, there will be some other way of setting the configuration. For example, in VS there is simply a dropdown menu:
-![mapping-release-dropdown.png](../../../assets/images/mapping/mapping-release-dropdown.png)
+![mapping-release-dropdown.png](../../../../assets/images/mapping/mapping-release-dropdown.png)
 
 ## Without Development Environment
 If you choose not to do this, you will need to download a [recent server build](https://wizards.cdn.spacestation14.com/fork/wizards-testing).

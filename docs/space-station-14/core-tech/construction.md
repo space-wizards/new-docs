@@ -1,11 +1,4 @@
 # Construction
-- Powerful
-- Data-Oriented
-- Event-Driven
-- Turing-Complete
-- Approved by PJB
-- Powered by Graph Theory and AI Pathfinding
-- Coded by the same nerd who brought you atmos and botany :^)
 
 ## TODO Index
 

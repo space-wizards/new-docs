@@ -1,7 +1,7 @@
 # Chemistry
 > _Medical's bartender, and sometimes an arms or drug dealer._
 
-![sugar](../../../assets/images/medical/sugar.png)
+![sugar](../../../../assets/images/medical/sugar.png)
 
 ## Concept
 

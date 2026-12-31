@@ -36,7 +36,7 @@ If a player has spent more than an hour actively playing ingame on a given day, 
 
 This mockup illustrates an example of how that'd look.
 
-![UI mockup of the playtime reminder](../../../assets/images/playtime-reminder-mockup.png)
+![UI mockup of the playtime reminder](../../../../assets/images/playtime-reminder-mockup.png)
 
 When implemented, this reminder should be simple, and to-the-point. No fluff necessary, just a pure statement of how many hours have been spent.
 
