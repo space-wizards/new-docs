@@ -1,4 +1,4 @@
 !!! BUG
-    This page is a Stub.
+    This page is a stub.
 
     Please consider writing this page.

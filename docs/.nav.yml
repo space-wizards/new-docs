@@ -3,9 +3,16 @@ sort:
 nav:
   - Home: index.md
   - Contribute:
-    - "contribute/index.md"
+    - Contribute: 
+      - "contribute/index.md"
     - Introduction:
-      - "contribute/introduction/*"
+      - "contribute/introduction/index.md"
+      - "contribute/introduction/dev-environment.md"
+      - "contribute/introduction/git-workflow.md"
+      - "contribute/introduction/game-workflow.md"
+      - "contribute/introduction/engine-workflow.md"
+      - "contribute/introduction/frequently-asked-questions.md"
+      - "contribute/introduction/learning-resources.md"
   - Game:
     - "space-station-14/index.md"
     - Core Tech References:

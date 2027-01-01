@@ -14,11 +14,12 @@ There are guides for contributors of all experiences and skill levels.
 
 <div class="grid cards" markdown>
 
--   :lucide-git-merge: **Introduction**
+-   :lucide-pencil: **Introduction**
 
     ---
 
     For first-time contributors, to setup development environments and workflows.
 
     [:octicons-arrow-right-24: Setup your environment](./introduction/index.md)
+
 </div>
