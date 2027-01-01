@@ -65,3 +65,14 @@
     box-shadow: 0 6px 14px rgba(0, 0, 0, 0.479);
     border-radius: 3px; /* Optional: softens the corners */
 }
+
+/* Content tabs to look like tables */
+.md-typeset .tabbed-set {
+    border: .05rem solid var(--md-typeset-table-color);
+    border-radius: 0.1rem;
+}
+
+.tabbed-block {
+    padding-inline: 0.75rem;
+}
+/* End of content tabs */
