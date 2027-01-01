@@ -23,18 +23,15 @@ If you would like to make contributions to this documentation site, it's hosted 
 
 ## Getting Started
 
-- [:question: How do I code?](development/tutorial/how-to-code.md)
-- [:package: Setting up the Dev Environment](development/tutorial/setup-dev-env.md)
 - [:page_with_curl: Core Game Design](space-station-14/design-documents/core-design/index.md)
 - [:world_map: Mapping](space-station-14/design-documents/mapping/index.md)
-- [:chart_with_upwards_trend: Git for the SS14 Developer](development/tutorial/git-for-ss14.md)
 
 
 ### What should I work on?
 
 * Talk to the developers in Discord.
 * Check [the list of issues](https://github.com/space-wizards/space-station-14/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc) for anything you can work on.
-* Reading through [Acronyms & Common Nomenclature](development/contributor-info/acronyms-and-nomenclature.md) as well as the other articles on this wiki in `Tips` or `Setup` will likely help you understand what is happening.
+* Reading through Acronyms & Common Nomenclature as well as the other articles on this wiki in `Tips` or `Setup` will likely help you understand what is happening.
 
 ### What repositories are part of Space Station 14?
 

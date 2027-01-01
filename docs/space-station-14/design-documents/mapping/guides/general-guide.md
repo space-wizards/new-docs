@@ -35,7 +35,7 @@ To test the map:
 
 # Setup
 ## With Development Environment
-A [development environment](../../../../development/tutorial/setup-dev-env.md) and [Git installation](../../../../development/tutorial/git-for-ss14.md) are strongly recommended, so that you can keep your local mapping server up to date and submit [pull requests](../../../../development/contributor-info/pull-request-guidelines.md).
+A development environment and Git installation are strongly recommended, so that you can keep your local mapping server up to date and submit pull requests.
 
 ### Tools Build
 If you are using a development enviroment instead of just hosting a local server, make sure to use Tools instead of Debug/DebugOpt mode. This is because Debug adds artificial lag (making mapping unpleasant) and crashes more (having more assertions enabled).

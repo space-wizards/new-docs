@@ -2,7 +2,7 @@
 
 The server has an embedded HTTP API for fetching status and sending commands remotely. This describes that API.
 
-By default, this HTTP API listens on the same port number as the game UDP port, but this can be changed with the relevant `status.*` [CVars](../development/specific-tutorials/config-file-reference.md). 
+By default, this HTTP API listens on the same port number as the game UDP port, but this can be changed with the relevant `status.*` CVars. 
 
 !!! warning
     This article uses comments in JSON to make stuff easier to describe. This is not standard JSON and just for example here. Don't put comments in JSON for real data.

@@ -14,7 +14,7 @@ Regardless of provider, Wizard's Den cannot offer support when hosting providers
 
 !!! danger "Pre-Packaged server builds should not be used for custom content"
     The only modifications you can do to a packaged server build is with the ``server_config.toml`` file.
-    If you wish to modify your server to add your own content or rules. You will need a [proper development environment](../development/tutorial/setup-dev-env.md) with your changes and then [package your own custom build.](#level-2-server-with-custom-code).
+    If you wish to modify your server to add your own content or rules. You will need a proper development environment with your changes and then [package your own custom build.](#level-2-server-with-custom-code).
     Doing so otherwise will probably result in a broken server and we will be unable to provide support for such issues.
 
 1. (Windows Only) Download and install the [Latest Microsoft Visual C++ Redistributable version](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170#latest-microsoft-visual-c-redistributable-version). (Resolves "Unable to load DLL libsodium" and similar errors)
@@ -85,7 +85,7 @@ lobbyenabled = true
 mode = 1
 ```
 
-See [Config File Reference](../development/specific-tutorials/config-file-reference.md) for a somewhat more thorough guide on server configuration.
+See Config File Reference for a somewhat more thorough guide on server configuration.
 
 ### Admin Privileges
 
@@ -102,7 +102,7 @@ By default, no admin privileges are set. A privileged administrator can give out
 
 
 ## Level 2: Server With Custom Code
-You will first need to [set up a development environment](../development/tutorial/setup-dev-env.md) in order to produce a server build using custom code. After you are done with that you can continue.
+You will first need to set up a development environment in order to produce a server build using custom code. After you are done with that you can continue.
 
 Next you will need to build the packaging tool itself:
 
@@ -128,7 +128,7 @@ For other services such as `SS14.Watchdog` you ALSO need the [ASP .NET Core 10 R
 ### Setting Rules
 By default, the server ships with no rules. To set custom rules for your own server:
 
-1. Fork the project if you have not already (which means also [setting up development environment](../development/tutorial/setup-dev-env.md))
+1. Fork the project if you have not already (which means also setting up development environment)
 2. Add a guidebook file with your rules in the `Resources/ServerInfo/Guidebook/ServerRules` directory. Follow the format of `DefaultRules.xml`
 3. Add a guidebook prototype entry in `Resources/Prototypes/Guidebook/rules.yml`. Pointing to the newly created guidebook text file file you made.
 4. Set the `server.rules_file` CCVar to the ID you set in the guidebook prototype you made in the previous step.
@@ -139,7 +139,7 @@ By default, the server ships with no rules. To set custom rules for your own ser
 
 2. Pick tags for your server based on the [standard tags](../robust-toolbox/server-http-api.md#standard-tags).
 
-3. Add the following lines to your [server configuration](../development/specific-tutorials/config-file-reference.md):
+3. Add the following lines to your server configuration]:
 
     ```toml
     [hub]
@@ -395,11 +395,8 @@ Type `./Robust.Server` then hit enter. If you see a bunch of stuff being printed
 
 ### Additional Troubleshooting
 
-[Troubleshooting](../development/contributor-info/troubleshooting-faq.md#server)
-
 ## Useful Links
 All of the important links on this page in one convenient place.
-* [Config Reference](../development/specific-tutorials/config-file-reference.md)
 * [.NET 10 Runtime](https://dotnet.microsoft.com/download) (Also included in full .NET 10 SDK)
 * [ASP.NET Core 10 Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) (Also included in full .NET 10 SDK)
 * [SS14.Watchdog](https://github.com/space-wizards/SS14.Watchdog/)
