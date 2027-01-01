@@ -4,6 +4,7 @@
 <!-- 
 SPDX-License-Identifier: MPL-2.0
 SPDX-FileCopyrightText: 2026 Aeshus (Thomas) 
+SPDX-FileCopyrightText: 2023-2026 Space Wizards and Contributors
 -->
 
 # Development Environment
