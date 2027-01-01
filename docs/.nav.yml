@@ -2,6 +2,10 @@ sort:
   by: path
 nav:
   - Home: index.md
+  - Contribute:
+    - "contribute/index.md"
+    - Introduction:
+      - "contribute/introduction/*"
   - Game:
     - "space-station-14/index.md"
     - Core Tech References:
