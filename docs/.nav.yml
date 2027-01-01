@@ -13,6 +13,22 @@ nav:
       - "contribute/introduction/engine-workflow.md"
       - "contribute/introduction/frequently-asked-questions.md"
       - "contribute/introduction/learning-resources.md"
+    - Art:
+      - "contribute/art/index.md"
+    - Code:
+      - "contribute/code/index.md"
+    - Maps:
+      - "contribute/maps/index.md"
+    - Design:
+      - "contribute/design/index.md"
+    - Translations:
+      - "contribute/translations/index.md"
+    - Administration:
+      - "contribute/administration/index.md"
+    - Security:
+      - "contribute/security/index.md"
+    - Audio:
+      - "contribute/audio/index.md"
   - Game:
     - "space-station-14/index.md"
     - Core Tech References:
