@@ -79,6 +79,9 @@
 
 /* Start of GitHub icons */
 .md-content .md-typeset a[href*="github.com"]:not(.md-icon)::before {
+    margin-left: 0.125em;
+    top: 0.15em;
+    right: 0.125em;
     content: "";
     display: inline-block;
     width: 1.125em;
@@ -118,7 +121,5 @@
     mask-repeat: no-repeat;
     mask-size: contain;
     position: relative;
-    top: 0.125em;
-    right: 0.125em;
 }
 /* End of GitHub Icons*/
