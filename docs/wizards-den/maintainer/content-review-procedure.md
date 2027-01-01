@@ -16,7 +16,7 @@ Any portion of this procedure may be waived and/or modified with written permiss
 ## Reviewing Content Pull Requests
 
 ### Reviewing the PR
-All pull requests must adhere to the [code conventions](../../wizards-den/maintainer/codebase-info/conventions.md).
+All pull requests must adhere to the [code conventions](../../development/contributor-info/conventions.md).
 
 All parts of the Pull Request Template must be filled out by the author.
 
@@ -108,7 +108,7 @@ Pull requests can be closed in two ways:
 
 #### Other Reasons for Closing
 - As previously mentioned, the pull request body is not filled out to an acceptable level given the changes.
-- The author has obviously not read the [code conventions](./codebase-info/conventions.md).
+- The author has obviously not read the [code conventions](../../development/contributor-info/conventions.md).
 - The PR's effects are inconsequential in the bigger picture for the amount of effort. Examples include:
   - Description changes that only make it "sound cooler" or "seem clearer" when in reality the name makes no difference.
   - Microbalancing, like small, finite adjustments of armor values, TC cost, etc. These changes should be rarely entertained.

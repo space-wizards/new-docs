@@ -53,6 +53,9 @@ nav:
         - "development/ss14-by-example/ui-and-you/*.md"
       - "development/ss14-by-example/*.md"
     - Specific Tutorials:
+      - Writing Feature Proposals: 
+        - "development/specific-tutorials/docs-tutorials/index.md"
+        - Feature Proposal Template: "development/specific-tutorials/docs-tutorials/proposal.md"
       - "development/specific-tutorials/*.md"
     - Engine Tutorials:
       - "development/engine-development/*.md"
