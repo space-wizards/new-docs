@@ -821,8 +821,8 @@ Time in the simulation may accelerate or slow down relative to "real time", depe
 
 Here are some of the differences between how in-simulation and out-of-simulation code should be written:
 
-| Thing you want to do | in-simulation | out-of-simulation |
-|-|---------------|-------------------|
-| "Default place" for singleton code. | Make an `EntitySystem` | Use a manager: make a new class, register it with IoC, and call it from `EntryPoint` or similar. |
-| Check elapsed time | `IGameTiming.CurTime` | `IGameTiming.RealTime`, `(R)Stopwatch`, `DateTime`, etc.
-| Send custom network messages | Networked entity events | Custom `NetMessage` |
+| Thing you want to do                | in-simulation           | out-of-simulation                                                                                |
+|-------------------------------------|-------------------------|--------------------------------------------------------------------------------------------------|
+| "Default place" for singleton code. | Make an `EntitySystem`  | Use a manager: make a new class, register it with IoC, and call it from `EntryPoint` or similar. |
+| Check elapsed time                  | `IGameTiming.CurTime`   | `IGameTiming.RealTime`, `(R)Stopwatch`, `DateTime`, etc.                                         |
+| Send custom network messages        | Networked entity events | Custom `NetMessage`                                                                              |
