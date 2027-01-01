@@ -46,6 +46,7 @@ nav:
     - "server-hosting/index.md"
     - "server-hosting/*"
   - WizDen:
+    - Home: "wizards-den/index.md"
     - General Staff:
       - "wizards-den/general-staff/staff-policy.md"
       - "wizards-den/general-staff/*"
@@ -60,3 +61,5 @@ nav:
         - "wizards-den/meetings/admin/*.md"
       - Maintainer:
         - "wizards-den/meetings/maintainer/*.md"
+  - Meta:
+    - "meta/*"
