@@ -2,7 +2,7 @@ sort:
   by: path
 nav:
   - Home: index.md
-  - Space Station 14:
+  - Game:
     - "space-station-14/index.md"
     - Core Tech References:
       - "space-station-14/core-tech/*"
@@ -18,7 +18,7 @@ nav:
       - "space-station-14/art/*.md"
     - Admin Tooling:
       - "space-station-14/admin-tools/*.md"
-  - Robust Toolbox:
+  - Engine:
     - "robust-toolbox/index.md"
     - "robust-toolbox/*.md"
     - Netcode:
@@ -38,10 +38,10 @@ nav:
     - Other Projects:
         - Launcher:
             - "robust-toolbox/other-projects/launcher/*.md"
-  - Server Hosting:
+  - Hosting:
     - "server-hosting/index.md"
     - "server-hosting/*"
-  - Wizard's Den:
+  - WizDen:
     - General Staff:
       - "wizards-den/general-staff/staff-policy.md"
       - "wizards-den/general-staff/*"
