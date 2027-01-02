@@ -27,6 +27,8 @@ This website contains information for contributors of all skill levels, from beg
 
 -   :lucide-gamepad-2: **Game**
 
+    ---
+
     Design proposals, maintainer meetings, and system documentation for Space Station 14.
 
     [:octicons-arrow-right-24: Build Space Station 14](./space-station-14/index.md)
@@ -40,6 +42,8 @@ This website contains information for contributors of all skill levels, from beg
     [:octicons-arrow-right-24: Extend RobustToolbox](./robust-toolbox/index.md)
 
 -   :lucide-engine: **Hosting**
+
+    ---
 
     Server and infrastructure hosting guides.
 
