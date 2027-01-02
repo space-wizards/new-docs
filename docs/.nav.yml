@@ -2,7 +2,32 @@ sort:
   by: path
 nav:
   - Home: index.md
-  - Space Station 14:
+  - Contribute:
+    - Contribute: 
+      - "contribute/index.md"
+    - Introduction:
+      - "contribute/introduction/index.md"
+      - "contribute/introduction/dev-environment.md"
+      - "contribute/introduction/git-workflow.md"
+      - "contribute/introduction/game-workflow.md"
+      - "contribute/introduction/engine-workflow.md"
+      - "contribute/introduction/frequently-asked-questions.md"
+      - "contribute/introduction/learning-resources.md"
+    - Art:
+      - "contribute/art/*"
+    - Code:
+      - "contribute/code/*"
+    - Maps:
+      - "contribute/maps/*"
+    - Translations:
+      - "contribute/translations/*"
+    - Administration:
+      - "contribute/administration/*"
+    - Security:
+      - "contribute/security/*"
+    - Audio:
+      - "contribute/audio/*"
+  - Game:
     - "space-station-14/index.md"
     - Core Tech References:
       - "space-station-14/core-tech/*"
@@ -18,7 +43,7 @@ nav:
       - "space-station-14/art/*.md"
     - Admin Tooling:
       - "space-station-14/admin-tools/*.md"
-  - Robust Toolbox:
+  - Engine:
     - "robust-toolbox/index.md"
     - "robust-toolbox/*.md"
     - Netcode:
@@ -38,31 +63,11 @@ nav:
     - Other Projects:
         - Launcher:
             - "robust-toolbox/other-projects/launcher/*.md"
-  - Developer Tutorials:
-    - development/tutorial/how-to-code.md
-    - development/tutorial/setup-dev-env.md
-    - development/tutorial/git-for-ss14.md
-    - Information For Contributors:
-      - "development/contributor-info/beginner-faq.md"
-      - "development/contributor-info/*.md"
-    - SS14 By Example:
-      - "development/ss14-by-example/index.md"
-      - Making A Sprite Dynamic:
-        - "development/ss14-by-example/making-a-sprite-dynamic/*.md"
-      - UI And You:
-        - "development/ss14-by-example/ui-and-you/*.md"
-      - "development/ss14-by-example/*.md"
-    - Specific Tutorials:
-      - Writing Feature Proposals: 
-        - "development/specific-tutorials/docs-tutorials/index.md"
-        - Feature Proposal Template: "development/specific-tutorials/docs-tutorials/proposal.md"
-      - "development/specific-tutorials/*.md"
-    - Engine Tutorials:
-      - "development/engine-development/*.md"
-  - Server Hosting:
+  - Hosting:
     - "server-hosting/index.md"
     - "server-hosting/*"
-  - Wizard's Den:
+  - WizDen:
+    - Home: "wizards-den/index.md"
     - General Staff:
       - "wizards-den/general-staff/staff-policy.md"
       - "wizards-den/general-staff/*"
@@ -77,3 +82,5 @@ nav:
         - "wizards-den/meetings/admin/*.md"
       - Maintainer:
         - "wizards-den/meetings/maintainer/*.md"
+  - Meta:
+    - "meta/*"

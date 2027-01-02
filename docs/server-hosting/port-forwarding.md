@@ -34,7 +34,7 @@ Using a VPN service may also be the only option you have if your ISP otherwise m
 
 The first thing to try is to enable UPnP port forwarding in the server configuration. The game server will try to automatically port forward by contacting your router. This may not work on all routers, and on some other routers you may first need to enable UPnP in the settings. Though if it does work, this is by far the easiest method.
 
-*See also: [Config File Reference](../development/specific-tutorials/config-file-reference.md)*
+*See also: Config File Reference*
 
 Open `server_config.toml` in a text editor. You should be able to find a section that looks like this:
 

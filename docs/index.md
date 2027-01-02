@@ -1,47 +1,92 @@
 ---
-icon: lucide/rocket
 title: Home
 ---
 
-!!! warning "Players beware"
+# Home
 
-    This is the developer's wiki. If you are a player, you are looking for [the player wiki](https://wiki.spacestation14.io/wiki/Main_Page).
+![Screenshot of](./assets/images/heroes/bar.png)
+/// caption
+The Plasma Station Bar in Space Station 14.
+///
+
+This is the developer documentation for Space Station 14, and its game engine, RobustToolbox.
+
+This website contains information for contributors of all skill levels, from beginning to contribute to seasoned maintainers of varying forks.
+
+## Navigation
+
+<div class="grid cards" markdown>
+
+-   :lucide-git-merge: **Contribute**
+
+    ---
+
+    Learn to contribute to Space Wizards projects, such as Space Station 14 and RobustToolbox
+
+    [:octicons-arrow-right-24: Get Started](./contribute/index.md)
+
+-   :lucide-gamepad-2: **Game**
+
+    ---
+
+    Design proposals, maintainer meetings, and system documentation for Space Station 14.
+
+    [:octicons-arrow-right-24: Build Space Station 14](./space-station-14/index.md)
+
+-   :lucide-cog: **Engine**
+
+    ---
+
+    Specifications, migration information, and core systems documentation for RobustToolbox.
+
+    [:octicons-arrow-right-24: Extend RobustToolbox](./robust-toolbox/index.md)
+
+-   :lucide-engine: **Hosting**
+
+    ---
+
+    Server and infrastructure hosting guides.
+
+    [:octicons-arrow-right-24: Host Your Community](./server-hosting/index.md)
+
+-   :lucide-wand-sparkles: **WizDen**
+
+    ---
+
+    Policies and procedures used by Wizards' Den.
+
+    [:octicons-arrow-right-24: Understand Wizards' Den](./wizards-den/index.md)
+
+-   :lucide-file-text: **Meta**
+
+    ---
+
+    Documentation on the documentation, editing policies.
+
+    
+    [:octicons-arrow-right-24: Improve Documentation](./meta/index.md)
+</div>
+
+## Projects
+
+On top of SS14 and RT, the Space Wizards organization also hosts additional projects that are open to contribution.
+
+Feel free to explore, look into, and contribute to these projects.
+
+| Project          | Description             | Links                                                       |
+| ---------------- | ----------------------- | ----------------------------------------------------------- |
+| SS14.Launcher    | Launcher                | [GitHub](https://github.com/space-wizards/SS14.Launcher)    |
+| RSIEdit          | Byond DMI importer      | [GitHub](https://github.com/space-wizards/RSIEdit)          |
+| SS14.MapServer   | Online Map Viewer       | [GitHub](https://github.com/space-wizards/SS14.MapServer)   |
+| SS14.Watchdog    | Server administration   | [GitHub](https://github.com/space-wizards/SS14.Watchdog)    |
+
+/// caption
+Prominent projects under the Space Wizards organization.
+///
 
 
-!!! question "Technical Issues"
+## About These Docs
 
-    If you are having difficulties with logging into the game or building it, please try the following resources:<br>
-    [:fontawesome-brands-discord: Discord](https://discord.gg/ss14). This is the most active community of developers for Space Station 14. Ask a question on the General or Help channel.<br>
-    [📲 FAQ](https://spacestation14.io/about/faq/)<br>
-    [🎮 Forums](https://forum.spacestation14.io/)
+This wiki is written in Python-flavored [Markdown](https://docs.requarks.io/en/editors/markdown), using the Zensical documentation website generator.
 
-
-This wiki is written in [Markdown](https://docs.requarks.io/en/editors/markdown) using Zensical. You can view our README.md for the docs site [here](https://github.com/space-wizards/docs/blob/master/README.md), which has useful information.
-
-If you would like to make contributions to this documentation site, it's hosted fully open source on GitHub and you can make a webedit PR to any page using the button in the top right. Check out our [Guide to Editing Docs](meta/editing-docs.md) page for more information.
-
-
-## Getting Started
-
-- [:question: How do I code?](development/tutorial/how-to-code.md)
-- [:package: Setting up the Dev Environment](development/tutorial/setup-dev-env.md)
-- [:page_with_curl: Core Game Design](space-station-14/design-documents/core-design/index.md)
-- [:world_map: Mapping](space-station-14/design-documents/mapping/index.md)
-- [:chart_with_upwards_trend: Git for the SS14 Developer](development/tutorial/git-for-ss14.md)
-
-
-### What should I work on?
-
-* Talk to the developers in Discord.
-* Check [the list of issues](https://github.com/space-wizards/space-station-14/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc) for anything you can work on.
-* Reading through [Acronyms & Common Nomenclature](development/contributor-info/acronyms-and-nomenclature.md) as well as the other articles on this wiki in `Tips` or `Setup` will likely help you understand what is happening.
-
-### What repositories are part of Space Station 14?
-
-* [Space Station 14](https://github.com/space-wizards/space-station-14) is the main codebase. It has the most priority issues. [Space Station 14 Issues](https://github.com/space-wizards/space-station-14/issues)
-* [Robust Toolbox](https://github.com/space-wizards/RobustToolbox) is the custom game engine. [Robust Toolbox Issues](https://github.com/space-wizards/RobustToolbox/issues)
-
-There are other repositories that do not have as many priority issues to work on. If you are still curious about them, they are here:
-
-* [Space-Wizards](https://github.com/space-wizards) 
-
+If you would like to make contributions to this documentation site, it's fully open source on [GitHub](https://github.com/space-wizards/docs), and is hosted via GitHub pages.
