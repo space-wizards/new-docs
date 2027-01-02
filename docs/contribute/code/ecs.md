@@ -1,6 +1,11 @@
 ---
 ---
 
+!!! BUG
+    This page is a stub.
+
+    Please consider writing this page.
+
 Culmination of the Entity, Component, and Systems guides
 
 Going to make Freeze Tag, the game:tm:

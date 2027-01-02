@@ -14,19 +14,19 @@ nav:
       - "contribute/introduction/frequently-asked-questions.md"
       - "contribute/introduction/learning-resources.md"
     - Art:
-      - "contribute/art/index.md"
+      - "contribute/art/*"
     - Code:
-      - "contribute/code/index.md"
+      - "contribute/code/*"
     - Maps:
-      - "contribute/maps/index.md"
+      - "contribute/maps/*"
     - Translations:
-      - "contribute/translations/index.md"
+      - "contribute/translations/*"
     - Administration:
-      - "contribute/administration/index.md"
+      - "contribute/administration/*"
     - Security:
-      - "contribute/security/index.md"
+      - "contribute/security/*"
     - Audio:
-      - "contribute/audio/index.md"
+      - "contribute/audio/*"
   - Game:
     - "space-station-14/index.md"
     - Core Tech References:
